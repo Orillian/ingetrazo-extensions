@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated": "2026-12-12T04:28Z",
+ "generated": "2026-12-12T04:29Z",
  "tags": [
   "analysis",
   "architecture",
@@ -4125,13 +4125,13 @@
   },
   {
    "id": "asset_manager",
-   "version": "0.8.0",
+   "version": "0.8.1",
    "author": "moominot",
    "author_url": "https://github.com/moominot",
    "license": "GPL-3.0-or-later",
    "repository": "https://github.com/moominot/ingetrazo-skp-dc-import",
-   "download": "https://github.com/moominot/ingetrazo-skp-dc-import/releases/download/asset_manager-v0.8.0/asset_manager-0.8.0.zip",
-   "sha256": "cb7ac191e022a011d9510cfd382fe14f0897b96a1d67279fda5fc9dfe8c507e5",
+   "download": "https://github.com/moominot/ingetrazo-skp-dc-import/releases/download/asset_manager-v0.8.1/asset_manager-0.8.1.zip",
+   "sha256": "1d1340f4c6c0936259b3a7853dee7f8f50f3dd681bd39844755e5ba6447369bd",
    "ingetrazo": "0.6.2.1",
    "tags": [
     "productivity",
@@ -4150,11 +4150,11 @@
     "pt": "Um bom companheiro do Render Studio: modelos, materiais e fundos 360° do desenho, do seu catálogo (com categorias) e do Poly Haven e ambientCG, grátis; salvar, exportar e proxies."
    },
    "description": {
-    "en": "A good companion of Render Studio: the models, materials and backgrounds to render with, in one place (it works on its own too). A tray tab with three pages, Models, Materials and Backgrounds, each with a source box: the drawing, your catalog or one of its folders, or the CC0 assets of Poly Haven and ambientCG. Categories (any number per item) with a filter; online assets bring theirs. Insert by button, double-click or dragging: a model follows the cursor, a material loads the paint bucket, a background becomes Render Studio's 360° background. Save to catalog keeps a material of the drawing (as IngeTrazo's .igmat when it can), a component (as an .igz) or an online asset; Export writes an item as files of its own. The catalog reads .igz, .skp, .gltf and .glb models (also inside .zip files), material sets downloaded from any site, .igmat, .skm, .pbr.json and .rsmat materials, and .hdr and .exr backgrounds; folders are watched in real time or read again with Update. On the drawing's components, from the right-click menu: select all, replace all, edit, or mark as a stand-in (translucent, left out of the render). Proxies: Insert as proxy puts in a light envelope while the full model is kept in an .igz next to the drawing; right-click: Make proxy, Show original, Show proxy, Open original in a new tab. A .skp keeps its components and dynamic data with the «Parametric components from .skp» extension. Requests only reach each site's own servers over https; downloads are checked, cached and reused."
+    "en": "A good companion of Render Studio: the models, materials and backgrounds to render with, in one place (it works on its own too). A tray tab with three pages, Models, Materials and Backgrounds, each with a source box: the drawing, your catalog or one of its folders, or the CC0 assets of Poly Haven and ambientCG. Categories (any number per item) with a filter; online assets bring theirs. Insert by button, double-click or dragging: a model follows the cursor, a material loads the paint bucket, a background becomes Render Studio's 360° background. Save to catalog keeps a material of the drawing (as IngeTrazo's .igmat when it can), a component (as an .igz) or an online asset; Export writes an item as files of its own. The catalog reads .igz, .skp, .gltf and .glb models (also inside .zip files), material sets downloaded from any site, .igmat, .skm, .pbr.json and .rsmat materials, and .hdr and .exr backgrounds; folders are watched in real time or read again with Update. On the drawing's components, from the right-click menu: select all, replace all, edit, or mark as a stand-in (translucent, left out of the render). Proxies: Insert as proxy puts in a light envelope while the full model is kept in an .igz next to the drawing; right-click: Make proxy, Show original, Show proxy, Open original in a new tab. A .skp keeps its components and dynamic data (with IngeTrazo 0.6.4 or later, or the «Parametric components from .skp» extension). Requests only reach each site's own servers over https; downloads are checked, cached and reused."
    },
    "reviewed": false,
    "added_at": "2026-11-22T00:04Z",
-   "updated_at": "2026-11-27T10:21Z",
+   "updated_at": "2026-12-12T04:28Z",
    "screenshot_sha": "ef30067db2127359",
    "thumb": "asset_manager.webp"
   },
