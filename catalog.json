@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated": "2026-12-09T23:55Z",
+ "generated": "2026-12-12T04:19Z",
  "tags": [
   "analysis",
   "architecture",
@@ -3908,13 +3908,13 @@
   },
   {
    "id": "floor_plan",
-   "version": "1.5",
+   "version": "1.6",
    "author": "Phillip Edwards (Eddy)",
    "author_url": "https://github.com/eddy-99",
    "license": "GPL-3.0-or-later",
    "repository": "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo",
-   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/2bb7268c219ed66d640786d141a3c68d13f72427/plugins/3D_Eddys/ed3d_floor_plan.py",
-   "sha256": "faaa65ec82313b2ad6644a36a2a9fd5f856e9805bfccef9d58453024ad96521a",
+   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/a0701db516f0fc7155d792e4c70f65aa3ffa6214/plugins/3D_Eddys/ed3d_floor_plan.py",
+   "sha256": "d032ff9b9d9c0e322a8227859778b1822c68a3edb722d79621a3d38dae5e4265",
    "ingetrazo": "0.5.11",
    "tags": [
     "drawing",
@@ -3933,7 +3933,7 @@
    },
    "reviewed": false,
    "added_at": "2026-11-16T05:32Z",
-   "updated_at": "2026-12-09T23:42Z",
+   "updated_at": "2026-12-12T04:18Z",
    "screenshot_sha": "92a5897b5c620f42",
    "thumb": "floor_plan.webp"
   },
