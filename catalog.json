@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated": "2026-12-12T04:21Z",
+ "generated": "2026-12-12T04:22Z",
  "tags": [
   "analysis",
   "architecture",
@@ -908,13 +908,13 @@
   },
   {
    "id": "layers_colours",
-   "version": "1.8",
+   "version": "1.9",
    "author": "Phillip Edwards (Eddy)",
    "author_url": "https://github.com/eddy-99",
    "license": "GPL-3.0-or-later",
    "repository": "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo",
-   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/2bb7268c219ed66d640786d141a3c68d13f72427/plugins/3D_Eddys/ed3d_layers_colours.py",
-   "sha256": "d3779acfbd03f1998f2da00f19bf66bc0a8e26f5f9d69f50c98d8121fab82544",
+   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/a0701db516f0fc7155d792e4c70f65aa3ffa6214/plugins/3D_Eddys/ed3d_layers_colours.py",
+   "sha256": "ef5ee985ad3c7dfa9a3f6102cc6173a10849b2d9ea5ca3c4ef83b72b820c8b50",
    "ingetrazo": "0.5.11",
    "tags": [
     "productivity",
@@ -933,7 +933,7 @@
    },
    "reviewed": false,
    "added_at": "2026-11-14T17:46Z",
-   "updated_at": "2026-12-09T23:40Z",
+   "updated_at": "2026-12-12T04:22Z",
    "screenshot_sha": "6df771eb5f3c7bba",
    "thumb": "layers_colours.webp"
   },
