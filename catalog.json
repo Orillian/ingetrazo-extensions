@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated": "2026-12-12T04:26Z",
+ "generated": "2026-12-12T04:27Z",
  "tags": [
   "analysis",
   "architecture",
@@ -4466,13 +4466,13 @@
   },
   {
    "id": "subframe",
-   "version": "1.7",
+   "version": "1.8",
    "author": "Phillip Edwards (Eddy)",
    "author_url": "https://github.com/eddy-99",
    "license": "GPL-3.0-or-later",
    "repository": "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo",
-   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/2bb7268c219ed66d640786d141a3c68d13f72427/plugins/3D_Eddys/ed3d_subframe.py",
-   "sha256": "4bc530381494631f27cb55e4cf46894e55bd62c6735944a29d69bb065a8f86a2",
+   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/a0701db516f0fc7155d792e4c70f65aa3ffa6214/plugins/3D_Eddys/ed3d_subframe.py",
+   "sha256": "c5b1a5190234758a6ecfdee38302dea52317c8a68c5ba5cd7bca62c2bdeb6aff",
    "ingetrazo": "0.5.11",
    "tags": [
     "drawing",
@@ -4491,7 +4491,7 @@
    },
    "reviewed": false,
    "added_at": "2026-11-16T05:31Z",
-   "updated_at": "2026-12-09T23:43Z",
+   "updated_at": "2026-12-12T04:27Z",
    "screenshot_sha": "de8bb6c188ed4536",
    "thumb": "subframe.webp"
   },
