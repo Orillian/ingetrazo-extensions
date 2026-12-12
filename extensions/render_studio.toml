@@ -1,5 +1,5 @@
 id = "render_studio"
-version = "0.30.1"
+version = "0.30.5"
 author = "moominot"
 author_url = "https://github.com/moominot"
 
@@ -8,8 +8,8 @@ license = "GPL-3.0-or-later"
 repository = "https://github.com/moominot/ingetrazo-render-studio"
 
 # The release asset, under the release's tag.
-download = "https://github.com/moominot/ingetrazo-render-studio/releases/download/v0.30.1/render_studio-0.30.1.zip"
-sha256 = "1ae6bfd3505e0d1e556106975c546df9d631e3d0463562731d7501baf172a736"
+download = "https://github.com/moominot/ingetrazo-render-studio/releases/download/v0.30.5/render_studio-0.30.5.zip"
+sha256 = "016313aad962222855996d719e59af012d78ce086a2a7be61ff15945931b0566"
 
 ingetrazo = "0.6.2.1"
 
