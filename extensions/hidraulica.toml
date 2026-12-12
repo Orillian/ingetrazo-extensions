@@ -1,0 +1,28 @@
+id = "hidraulica"
+version = "3.6"
+author = "Alexandre Monteiro Silva"
+author_url = "https://github.com/lexmonteiroGM"
+
+license = "GPL-3.0-or-later"
+
+repository = "https://github.com/lexmonteiroGM/ingetrazo-hidraulica"
+
+download = "https://raw.githubusercontent.com/lexmonteiroGM/ingetrazo-hidraulica/v3.6/src/hidraulica.py"
+
+sha256 = "8ec952819e34f7f8bc042aaacd50a981d18f4eb763451585dd2f78a0b2d23949"
+
+ingetrazo = "0.6.4.2"
+
+tags = ["architecture", "bim", "structures"]
+
+screenshot = "hidraulica.webp"
+
+[name]
+pt = "Hidráulica · tubulação BIM"
+es = "Hidráulica · tubería BIM"
+en = "Hydraulics · BIM piping"
+
+[summary]
+pt = "Água fria, quente, esgoto e pluvial com conexões detectadas pelos ângulos do eixo, 130 peças com cotas de fabricante, caixas sifonadas, IFC e lista de materiais com orçamento."
+es = "Agua fría, caliente, desagüe y pluvial con conexiones detectadas por los ángulos del eje, 130 piezas con cotas de fabricante, cajas sifónicas, IFC y medición con presupuesto."
+en = "Cold water, hot water, drainage and rainwater with fittings detected from the axis angles, 130 parts with manufacturer dimensions, floor drains, IFC and a bill of materials with costing."
