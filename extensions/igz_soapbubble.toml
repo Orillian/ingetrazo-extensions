@@ -1,0 +1,43 @@
+# Ficha para o catálogo de extensões do IngeTrazo.
+# Destino no pull request: extensions/igz_soapbubble.toml
+# Repositório do catálogo: https://github.com/ingelibre/ingetrazo-extensions
+#
+# Campos conferidos pelo robô do catálogo (tools/catalog.py):
+#   id         → ^[a-z][a-z0-9_]{1,47}$ (igual ao nome da pasta do plugin)
+#   version    → ^\d+(\.\d+){0,3}([.-]?[a-z0-9]+)?$
+#   license    → SPDX de licença livre que conviva com GPL-3.0
+#   download   → URL do .zip (com TAG, nunca «main») e sha256 dele
+#   ingetrazo  → versão do IngeTrazo com que o plugin foi testado
+#   tags       → 1 a 4 da lista fixa do catálogo
+#
+# Depois de qualquer alteração no código: rode `python tools/build_dist.py`,
+# publique o ZIP numa Release e atualize version, download e sha256 aqui.
+
+id = "igz_soapbubble"
+version = "1.0.1"
+author = "Ezequiel M. Rezende"
+author_url = "https://github.com/em-rezende"
+
+license = "GPL-3.0-or-later"
+repository = "https://github.com/em-rezende/Ingetrazo-igz-soapbubble"
+download = "https://github.com/em-rezende/Ingetrazo-igz-soapbubble/releases/download/v1.0.1/igz_soapbubble-1.0.1.zip"
+sha256 = "4fabfe96a00e9e464ffbf3ebf9afb5f31cb7eceeb2a61df2b31767305644e2d8"
+
+ingetrazo = "0.6.3.2"
+screenshot = "igz_soapbubble.png"
+tags = ["architecture", "structures"]
+
+[name]
+es = "Burbuja de Jabón"
+en = "Soap Bubble"
+pt = "Bolha de Sabão"
+
+[summary]
+es = "Superficies de burbuja de jabón y membranas mínimas a partir de un contorno 3D seleccionado o de presets paramétricos, más una herramienta de presión en vivo que infla o hunde una malla existente."
+en = "Procedural soap-bubble and minimal-skin surfaces from a selected 3D contour or parametric presets, plus a live pressure tool that inflates or depresses an existing mesh along its normals."
+pt = "Superfícies de bolha de sabão e membranas mínimas a partir de um contorno 3D selecionado ou de presets paramétricos, mais uma ferramenta de pressão ao vivo que infla ou afunda uma malha existente."
+
+[description]
+es = "Genera superficies de burbuja y membranas mínimas directamente en la vista de IngeTrazo, a partir de un contorno 3D seleccionado (aristas, vértices o curvas) o de presets paramétricos: cúpula neumática, paraboloide hiperbólico y silla de montar. La malla se relaja con suavizado laplaciano iterativo para equilibrar la tensión superficial, se orienta automáticamente y puede crearse como grupo independiente. La herramienta Burbuja de Presión infla o hunde una malla existente a lo largo de sus normales, con vista previa en vivo mientras se arrastra el control, indicador de magnitud y dirección, y deshacer/rehacer integrado en el historial del modelo."
+en = "Generates soap-bubble and minimal-skin surfaces directly in the IngeTrazo viewport, either from a selected 3D contour (edges, vertices or curves) or from parametric presets: pneumatic dome, hyperbolic paraboloid and saddle. The mesh is relaxed with iterative Laplacian smoothing to balance surface tension, faces are oriented automatically, and the result can be created as its own group. The Bubble Pressure tool inflates or depresses an existing mesh along its normals, with a live preview while the slider is dragged, a magnitude and direction indicator, and undo/redo integrated into the model history."
+pt = "Gera superfícies de bolha e membranas mínimas diretamente na viewport do IngeTrazo, a partir de um contorno 3D selecionado (arestas, vértices ou curvas) ou de presets paramétricos: cúpula pneumática, parabolóide hiperbólico e sela. A malha é relaxada com suavização laplaciana iterativa para equilibrar a tensão superficial, as faces são orientadas automaticamente e o resultado pode ser criado como um grupo próprio. A ferramenta Pressão da Bolha infla ou afunda uma malha existente ao longo das normais, com pré-visualização ao vivo enquanto o controle é arrastado, indicador de magnitude e direção, e desfazer/refazer integrado ao histórico do modelo."
