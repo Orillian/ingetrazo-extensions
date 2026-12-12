@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated": "2026-12-12T04:19Z",
+ "generated": "2026-12-12T04:20Z",
  "tags": [
   "analysis",
   "architecture",
@@ -420,13 +420,13 @@
   },
   {
    "id": "plugins_toolbar",
-   "version": "1.29",
+   "version": "1.30",
    "author": "Phillip Edwards (Eddy)",
    "author_url": "https://github.com/eddy-99",
    "license": "GPL-3.0-or-later",
    "repository": "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo",
-   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/2bb7268c219ed66d640786d141a3c68d13f72427/plugins/3D_Eddys/ed3d_plugins_toolbar.py",
-   "sha256": "164d3878706e0cf521f658c02628dd0848e06bd24c88ca6ae53dbb942aee775b",
+   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/a0701db516f0fc7155d792e4c70f65aa3ffa6214/plugins/3D_Eddys/ed3d_plugins_toolbar.py",
+   "sha256": "fbf3e0cc2cb7a38c4741bfc9b9136a6f5d44af4e0aafb1ff92368dc774b72886",
    "ingetrazo": "0.5.11",
    "tags": [
     "productivity"
@@ -444,7 +444,7 @@
    },
    "reviewed": false,
    "added_at": "2026-11-01T14:54Z",
-   "updated_at": "2026-12-09T23:40Z",
+   "updated_at": "2026-12-12T04:19Z",
    "screenshot_sha": "f8ac91d11b01ea0b",
    "thumb": "plugins_toolbar.webp"
   },
