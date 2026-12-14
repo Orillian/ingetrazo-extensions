@@ -1,0 +1,21 @@
+id = "ed3d_bend"
+version = "1.0"
+author = "Phillip Edwards (Eddy)"
+author_url = "https://github.com/eddy-99"
+license = "GPL-3.0-or-later"
+repository = "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo"
+download = "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/f22598d3fd1e5bb9f4c4b5e53215ee7a4a5cd069/plugins/3D_Eddys/ed3d_bend.py"
+sha256 = "c9f073985e6cb78c7455b76c810b1c7d5101915deaa17c32a28742030799dca5"
+ingetrazo = "0.5.11"
+tags = ["drawing"]
+screenshot = "ed3d_bend.webp"
+
+[name]
+es = "Curvar 3D"
+en = "3D Bend"
+pt = "Curvar 3D"
+
+[summary]
+es = "Curva cualquier objeto: alrededor de un arco por ángulo o radio, desde la cara que eliges tirando de una flecha, o a lo largo de una línea dibujada; hasta una vuelta completa. Puentes con sus ladrillos incluidos."
+en = "Bend anything: round a curve by angle or radius, from a face you pick by pulling a red arrow, or along a line you draw - right round to a full ring. Whole bridges bend with their brickwork."
+pt = "Curva qualquer objeto: à volta de um arco por ângulo ou raio, a partir da face que escolhe puxando uma seta, ou ao longo de uma linha desenhada; até uma volta completa. Pontes com os tijolos incluídos."
