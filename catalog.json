@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated": "2026-12-14T17:26Z",
+ "generated": "2026-12-14T17:27Z",
  "tags": [
   "analysis",
   "architecture",
@@ -717,6 +717,36 @@
    "thumb": "notepad.webp"
   },
   {
+   "id": "ed3d_tunnel_portals",
+   "version": "1.3",
+   "author": "Phillip Edwards (Eddy)",
+   "author_url": "https://github.com/eddy-99",
+   "license": "GPL-3.0-or-later",
+   "repository": "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo",
+   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/f22598d3fd1e5bb9f4c4b5e53215ee7a4a5cd069/plugins/3D_Eddys/ed3d_tunnel_portals.py",
+   "sha256": "f1bfc0c989b3a911169bbec18c4de18cbc5b9b45ef7f2e8e60ff44ed60f9a72a",
+   "ingetrazo": "0.5.11",
+   "tags": [
+    "fabrication"
+   ],
+   "screenshot": "ed3d_tunnel_portals.webp",
+   "name": {
+    "es": "Bocas de túnel 3D",
+    "en": "3D Tunnel Portals",
+    "pt": "Bocas de túnel 3D"
+   },
+   "summary": {
+    "es": "Bocas de túnel listas para imprimir a cualquier escala: muro frontal con arco de ladrillo o piedra y clave, pretil, pilastras o almenas, placa, muros de ala y revestimiento. Vía única, doble o estrecha. Cada pieza se imprime tumbada.",
+    "en": "Print-ready tunnel mouths at any scale: face wall with a brick or stone arch ring and keystone, parapet, pilasters or battlements, a plaque, wing walls and the tunnel lining. Single, double or narrow gauge. Every piece prints flat.",
+    "pt": "Bocas de túnel prontas a imprimir em qualquer escala: muro frontal com arco de tijolo ou pedra e fecho, parapeito, pilastras ou ameias, placa, muros de ala e revestimento. Via única, dupla ou estreita. Cada peça imprime-se deitada."
+   },
+   "reviewed": false,
+   "added_at": "2026-12-14T17:27Z",
+   "updated_at": "2026-12-14T17:27Z",
+   "screenshot_sha": "2be8738f5e603999",
+   "thumb": "ed3d_tunnel_portals.webp"
+  },
+  {
    "id": "igz_soapbubble",
    "version": "1.0.1",
    "author": "Ezequiel M. Rezende",
@@ -972,6 +1002,36 @@
    "updated_at": "2026-12-12T04:22Z",
    "screenshot_sha": "6df771eb5f3c7bba",
    "thumb": "layers_colours.webp"
+  },
+  {
+   "id": "ed3d_wagon_loads",
+   "version": "1.6",
+   "author": "Phillip Edwards (Eddy)",
+   "author_url": "https://github.com/eddy-99",
+   "license": "GPL-3.0-or-later",
+   "repository": "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo",
+   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/f22598d3fd1e5bb9f4c4b5e53215ee7a4a5cd069/plugins/3D_Eddys/ed3d_wagon_loads.py",
+   "sha256": "8ad6668b799f5e4822d2d5893ae589b93ed4ea4d508822ac238dd1ba9b3e5ddc",
+   "ingetrazo": "0.5.11",
+   "tags": [
+    "fabrication"
+   ],
+   "screenshot": "ed3d_wagon_loads.webp",
+   "name": {
+    "es": "Cargas de vagón 3D",
+    "en": "3D Wagon Loads",
+    "pt": "Cargas de vagão 3D"
+   },
+   "summary": {
+    "es": "Cargas para vagones listas para imprimir: barriles, bidones, lecheras, cajas, sacos, madera, troncos, tubos, montones y cargas mixtas, con una lona atada. La lona necesita Blender instalado (gratis, blender.org); las cargas no.",
+    "en": "Print-ready wagon loads: barrels, drums, churns, crates, sacks, timber, logs, pipes, heaps and mixed loads, with a roped tarpaulin over the top. The sheet needs Blender installed (free, blender.org); the loads don't.",
+    "pt": "Cargas de vagão prontas a imprimir: barris, bidões, bilhas, caixotes, sacos, madeira, troncos, tubos, montes e cargas mistas, com uma lona atada. A lona precisa do Blender instalado (grátis, blender.org); as cargas não."
+   },
+   "reviewed": false,
+   "added_at": "2026-12-14T17:27Z",
+   "updated_at": "2026-12-14T17:27Z",
+   "screenshot_sha": "2489685b6ce49665",
+   "thumb": "ed3d_wagon_loads.webp"
   },
   {
    "id": "signs",
