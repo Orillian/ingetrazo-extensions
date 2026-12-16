@@ -260,6 +260,36 @@
    "thumb": "perspective_matcher.webp"
   },
   {
+   "id": "ed3d_platforms",
+   "version": "1.5",
+   "author": "Phillip Edwards (Eddy)",
+   "author_url": "https://github.com/eddy-99",
+   "license": "GPL-3.0-or-later",
+   "repository": "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo",
+   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/467587a91c954d4eaa9f76ebcdab350e99c02fec/plugins/3D_Eddys/ed3d_platforms.py",
+   "sha256": "405c35cc8a7a84af93b2777e4abf55af1ee6bbefc6e3f0efb76b1ff06310a13e",
+   "ingetrazo": "0.5.11",
+   "tags": [
+    "fabrication"
+   ],
+   "screenshot": "ed3d_platforms.webp",
+   "name": {
+    "es": "Andenes 3D",
+    "en": "3D Platforms",
+    "pt": "Plataformas 3D"
+   },
+   "summary": {
+    "es": "Andenes listos para imprimir a cualquier escala: ladrillo, piedra, arcos en el frente, madera sobre caballetes, hormigón o moderno con línea amarilla. Laterales o de isla, con rampas, siguiendo rectas y curvas.",
+    "en": "Print-ready station platforms at any scale: brick, stone, arches in the face, timber on trestles, concrete or modern with a yellow line. Side or island, with ramps, following your straights and curves.",
+    "pt": "Plataformas prontas a imprimir em qualquer escala: tijolo, pedra, arcos na frente, madeira sobre cavaletes, betão ou moderna com linha amarela. Laterais ou em ilha, com rampas, seguindo retas e curvas."
+   },
+   "reviewed": false,
+   "added_at": "2026-12-16T16:03Z",
+   "updated_at": "2026-12-16T16:03Z",
+   "screenshot_sha": "b1f6eae36a21d102",
+   "thumb": "ed3d_platforms.webp"
+  },
+  {
    "id": "analisis_sitio",
    "version": "1.12.0",
    "author": "Jufego",
