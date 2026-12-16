@@ -1,0 +1,21 @@
+id = "simetria"
+version = "1.1.1"
+author = "NoobDev"
+author_url = "https://github.com/FernandoSilvaC"
+license = "MIT"
+repository = "https://github.com/FernandoSilvaC/ingetrazo-simetria"
+download = "https://github.com/FernandoSilvaC/ingetrazo-simetria/releases/download/v1.1.1/Simetria_IngeTrazo_v1.1.1.zip"
+sha256 = "970c8c2c723da2ad9cb7d8b8e02d0e2d0b73fdac478eb4cc3c614c8aaa5d22a9"
+ingetrazo = "0.6.5"
+tags = ["productivity", "architecture"]
+screenshot = "simetria.webp"
+
+[name]
+pt = "Simetria"
+es = "Simetría"
+en = "Symmetry"
+
+[summary]
+pt = "Simetria ao vivo: arraste e gire o plano em tempo real (passo de rotação configurável), corte um lado e solde a costura. Funciona em geometria solta, grupos e componentes."
+es = "Simetría en vivo: arrastra y gira el plano en tiempo real (paso de rotación configurable), corta un lado y suelda la costura. Funciona con geometría suelta, grupos y componentes."
+en = "Live symmetry: drag and rotate the plane in real time (adjustable rotation step), slice one side and weld the seam. Works on loose geometry, groups and components."
