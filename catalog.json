@@ -1103,13 +1103,13 @@
   },
   {
    "id": "corrugated_iron",
-   "version": "1.5",
+   "version": "1.6",
    "author": "Phillip Edwards (Eddy)",
    "author_url": "https://github.com/eddy-99",
    "license": "GPL-3.0-or-later",
    "repository": "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo",
-   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/2bb7268c219ed66d640786d141a3c68d13f72427/plugins/3D_Eddys/ed3d_corrugated_iron.py",
-   "sha256": "9f4729baaf9621031614928c51030894f64dd20960a17076bfb92011c010aa0c",
+   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/467587a91c954d4eaa9f76ebcdab350e99c02fec/plugins/3D_Eddys/ed3d_corrugated_iron.py",
+   "sha256": "a892d3f96cf5bf14a5ba430e2b352fe6ac66a546201d1d6ee5a0e201e100e3a9",
    "ingetrazo": "0.5.11",
    "tags": [
     "architecture",
@@ -1128,7 +1128,7 @@
    },
    "reviewed": false,
    "added_at": "2026-11-01T17:47Z",
-   "updated_at": "2026-12-09T23:41Z",
+   "updated_at": "2026-12-16T16:01Z",
    "screenshot_sha": "ad1740c3f1bd72f8",
    "thumb": "corrugated_iron.webp"
   },
