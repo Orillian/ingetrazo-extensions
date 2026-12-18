@@ -64,7 +64,7 @@ LICENCES = {
 TAGS = {
     "architecture", "bim", "structures", "terrain", "drawing", "analysis",
     "import-export", "rendering", "fabrication", "productivity",
-    "education", "other",
+    "education", "gaming", "physics", "other",
 }
 
 REQUIRED = ("id", "name", "summary", "author", "license", "repository",

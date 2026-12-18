@@ -1,0 +1,20 @@
+id = "juego_monedas"
+version = "0.6.6"
+author = "IngeTrazo"
+author_url = "https://github.com/ingelibre"
+license = "GPL-3.0-or-later"
+repository = "https://github.com/ingelibre/ingetrazo/blob/v0.6.6/examples/games/juego_monedas.py"
+download = "https://raw.githubusercontent.com/ingelibre/ingetrazo/v0.6.6/examples/games/juego_monedas.py"
+sha256 = "136e46ba9b394cdd66d99739a2008996a5c19f1d7575ec144cf20e937f467476"
+ingetrazo = "0.6.6"
+tags = ["gaming", "education"]
+
+[name]
+es = "Caza de monedas"
+en = "Coin hunt"
+pt = "Caça às moedas"
+
+[summary]
+es = "Un juego pequeño en tu propio modelo: una bola recoge monedas contra reloj, sube gradas, choca con los muros y empuja una caja, con teclado o mando. Es la plantilla para hacer tu juego."
+en = "A small game in your own model: a ball collects coins before time runs out, climbs steps, stops at walls and pushes a crate, with keyboard or game pad. It is the template to make your own game; the model never changes."
+pt = "Um pequeno jogo dentro do seu próprio modelo: uma bola recolhe moedas antes que o tempo acabe, sobe degraus, para nas paredes e empurra uma caixa, com teclado ou controle. É o modelo para fazer o seu próprio jogo; o modelo nunca muda."

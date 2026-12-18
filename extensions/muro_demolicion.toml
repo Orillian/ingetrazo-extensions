@@ -1,0 +1,20 @@
+id = "muro_demolicion"
+version = "0.6.6"
+author = "IngeTrazo"
+author_url = "https://github.com/ingelibre"
+license = "GPL-3.0-or-later"
+repository = "https://github.com/ingelibre/ingetrazo/blob/v0.6.6/examples/games/muro_demolicion.py"
+download = "https://raw.githubusercontent.com/ingelibre/ingetrazo/v0.6.6/examples/games/muro_demolicion.py"
+sha256 = "b7e2343c2e5d3d112fedfba69e31bac2b9465f1a6fa8a3c2fd2ef037097f2e35"
+ingetrazo = "0.6.6"
+tags = ["gaming", "physics", "education"]
+
+[name]
+es = "Demolición de muro"
+en = "Wall demolition"
+pt = "Demolição de muro"
+
+[summary]
+es = "Un muro de 247 bloques y una grúa con bola de demolición en tu modelo: derríbalo con la bola, lanzando bolas o con una explosión, y mira caer los escombros con física real. Necesita el motor Rust."
+en = "A 247-block wall and a crane with a wrecking ball in your model: bring it down with the ball, by throwing balls or with an explosion, and watch the rubble fall with real physics. Needs the Rust engine."
+pt = "Um muro de 247 blocos e um guindaste com bola de demolição no seu modelo: derrube-o com a bola, lançando bolas ou com uma explosão, e veja os escombros caírem com física real. Precisa do motor Rust."

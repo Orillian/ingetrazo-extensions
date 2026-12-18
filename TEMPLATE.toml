@@ -26,7 +26,8 @@ sha256 = "0000000000000000000000000000000000000000000000000000000000000000"
 ingetrazo = "0.5.7"
 
 # 1 to 4 of: architecture, bim, structures, terrain, drawing, analysis,
-# import-export, rendering, fabrication, productivity, education, other
+# import-export, rendering, fabrication, productivity, education, gaming,
+# physics, other
 tags = ["architecture"]
 
 # Optional: a picture in screenshots/ (png, jpg or webp, under 600 KB, ~1200×750).

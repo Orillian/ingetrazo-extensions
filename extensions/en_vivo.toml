@@ -1,0 +1,20 @@
+id = "en_vivo"
+version = "0.6.6"
+author = "IngeTrazo"
+author_url = "https://github.com/ingelibre"
+license = "GPL-3.0-or-later"
+repository = "https://github.com/ingelibre/ingetrazo/tree/v0.6.6/examples/extensions/en_vivo"
+download = "https://raw.githubusercontent.com/ingelibre/ingetrazo/v0.6.6/examples/catalog/en_vivo.zip"
+sha256 = "ee1bfc16fbab6ae55553bbd1959f0baba34030eae6e2d03e108abdd091056d9e"
+ingetrazo = "0.6.6"
+tags = ["productivity", "architecture", "education"]
+
+[name]
+es = "En vivo"
+en = "Live"
+pt = "Ao vivo"
+
+[summary]
+es = "Comparte el modelo que dibujas con un enlace secreto en tu red: los invitados lo ven cambiar en su navegador, siguen tu cámara o recorren solos, y conversan contigo en un chat. Viene instalada."
+en = "Share the model you are drawing with a secret link on your network: guests watch it change in their browser, follow your camera or walk on their own, and talk with you in a chat. Comes installed."
+pt = "Compartilhe o modelo que você desenha com um link secreto na sua rede: os convidados o veem mudar no navegador, seguem sua câmera ou passeiam sozinhos e conversam com você num chat. Vem instalada."
