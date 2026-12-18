@@ -1,0 +1,21 @@
+id = "ed3d_furniture"
+version = "2.0"
+author = "Phillip Edwards (Eddy)"
+author_url = "https://github.com/eddy-99"
+license = "GPL-3.0-or-later"
+repository = "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo"
+download = "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/bc319657ed94469446171258ebd1b146400347e3/plugins/3D_Eddys/ed3d_furniture.py"
+sha256 = "9fe35ebe6f2c9fb0154c1df6d649d108c446faf10b0adde6da38fbe6f3ee3ff9"
+ingetrazo = "0.5.11"
+tags = ["architecture", "fabrication"]
+screenshot = "ed3d_furniture.webp"
+
+[name]
+es = "Muebles y accesorios 3D"
+en = "3D Furniture & Fittings"
+pt = "Mobiliário e acessórios 3D"
+
+[summary]
+es = "Sillas, mesas, relojes, cabinas telefónicas, buzones, inodoros y menaje para casa, estación y calle, a cualquier escala. Guárdelos en sus componentes o añada sus propios modelos STL."
+en = "Chairs, tables, clocks, phone boxes, post boxes, toilets and kitchen things for the house, station and street, any scale. Save them to your components or add your own STL models."
+pt = "Cadeiras, mesas, relógios, cabines telefónicas, marcos do correio, sanitários e loiça para casa, estação e rua, qualquer escala. Guarde-os nos componentes ou junte os seus modelos STL."
