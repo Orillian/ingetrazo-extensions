@@ -1,0 +1,26 @@
+id = "visita_virtual"
+version = "0.5.0"
+author = "moominot"
+author_url = "https://github.com/moominot"
+
+license = "GPL-3.0-or-later"
+
+repository = "https://github.com/moominot/ingetrazo-render-studio-tour"
+
+# The release asset, under the release's tag.
+download = "https://github.com/moominot/ingetrazo-render-studio-tour/releases/download/v0.5.0/render_studio_360_tour-0.5.0.zip"
+sha256 = "33cf8423fecdfc3db0296315e01770b0917a32d1d97ab35637f6a48a2b784715"
+
+ingetrazo = "0.6.2.1"
+
+tags = ["rendering", "architecture"]
+
+[name]
+es = "Render Studio 360 Tour"
+en = "Render Studio 360 Tour"
+pt = "Render Studio 360 Tour"
+
+[summary]
+es = "Marca puntos de vista en el modelo, Render Studio hace panorámicas 360° de cada uno y se exporta una visita virtual en un solo HTML: zonas con plano, enlaces entre puntos y etiquetas con texto, imágenes y vídeos. Requiere Render Studio."
+en = "Mark viewpoints on the model, Render Studio renders a 360° panorama of each, and you export a virtual tour as one HTML file: zones with maps, links between points, and labels with text, pictures and videos. Needs Render Studio."
+pt = "Marque pontos de vista no modelo, o Render Studio gera panoramas 360° de cada um e exporta-se uma visita virtual num único HTML: zonas com planta, ligações entre pontos e etiquetas com texto, imagens e vídeos. Requer o Render Studio."
