@@ -1,0 +1,25 @@
+id = "gamepad_nav"
+version = "0.2.0"
+author = "G. Andreotti"
+author_url = "https://github.com/joejivaros"
+
+license = "GPL-3.0-or-later"
+
+repository = "https://github.com/joejivaros/Plugin"
+
+download = "https://github.com/joejivaros/Plugin/releases/download/gamepad_nav-v0.2.0/gamepad_nav-v0.2.0.zip"
+sha256 = "cc0f7512a8261d6dfc24de2c78ab8f070e93f0c1c3c326b3fa37e23729fb27e1"
+
+ingetrazo = "0.6.5.1"
+
+tags = ["productivity", "architecture"]
+
+[name]
+en = "Gamepad Navigation"
+es = "Navegación con mando"
+pt = "Navegação com controle"
+
+[summary]
+en = "Walk through the model, look around, orbit and step through the scenes with a game controller (PS4 or Xbox-type) on Windows, Linux and macOS, with walls and stairs as in Walk."
+es = "Recorra el modelo, mire alrededor, orbite y pase de una escena a otra con un mando de juego (PS4 o tipo Xbox) en Windows, Linux y macOS, con paredes y escaleras como en Caminar."
+pt = "Percorra o modelo, olhe ao redor, orbite e passe pelas cenas com um controle de jogo (PS4 ou tipo Xbox) no Windows, Linux e macOS, com paredes e escadas como em Caminhar."
