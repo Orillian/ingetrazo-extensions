@@ -1,5 +1,5 @@
 id = "hidraulica"
-version = "3.10"
+version = "3.11"
 author = "Alexandre Monteiro Silva"
 author_url = "https://github.com/lexmonteiroGM"
 
@@ -7,9 +7,9 @@ license = "GPL-3.0-or-later"
 
 repository = "https://github.com/lexmonteiroGM/ingetrazo-hidraulica"
 
-download = "https://raw.githubusercontent.com/lexmonteiroGM/ingetrazo-hidraulica/v3.10/src/hidraulica.py"
+download = "https://raw.githubusercontent.com/lexmonteiroGM/ingetrazo-hidraulica/v3.11/src/hidraulica.py"
 
-sha256 = "81b69a55ea8042f8deb0f7b2a1b29843d1c390b9298d73f782b2c5285266a37d"
+sha256 = "9d253a57c63af54883ae987bf947c92474221cd92d848cc4c1acca590f850fca"
 
 ingetrazo = "0.6.4.2"
 
@@ -26,3 +26,52 @@ en = "Hydraulics · BIM piping"
 pt = "Água fria, quente, esgoto e pluvial com conexões detectadas pelos ângulos do eixo, 130 peças com cotas de fabricante, caixas sifonadas, IFC e lista de materiais com orçamento."
 es = "Agua fría, caliente, desagüe y pluvial con conexiones detectadas por los ángulos del eje, 130 piezas con cotas de fabricante, cajas sifónicas, IFC y medición con presupuesto."
 en = "Cold water, hot water, drainage and rainwater with fittings detected from the axis angles, 130 parts with manufacturer dimensions, floor drains, IFC and a bill of materials with costing."
+
+[description]
+pt = """Água fria, água quente, esgoto e pluvial desenhados como o arquiteto pensa: você traça o eixo do tubo, e a extensão cuida do resto.
+
+O eixo é o dado; a malha é descartável. Cada ramal guarda o caminho, a bitola por trecho e o sistema, então mudar o DN no meio do ramal gera sozinho a redução certa, e bifurcar com bitola diferente gera Y ou tê com redução — sem redesenhar nada.
+
+As conexões são detectadas pelos ângulos do eixo, não por preferência: o par de arestas mais colinear é o trecho que passa, e a que sobra é o ramo — a ~90° vira tê, a ~45° vira Y. Junta que não fecha por bitola aparece numa fila para você resolver com um clique, e nada vira peça sem sua confirmação. 130 peças com cotas de fabricante, sólidos ocos e fechados, na bitola que existir no catálogo.
+
+Os avisos das NBR 5626, 8160 e 5688 são informativos, nunca bloqueantes: a extensão sugere, o arquiteto decide.
+
+Caixas sifonadas, caixas de gordura, tampas e ralos já vêm dentro da extensão, com a cobertura certa para o tamanho do corpo.
+
+Fecha num orçamento de verdade: lista de materiais em HTML e PDF, tubo por DN, peça por tipo, terminal por tipo — e a origem de cada preço declarada (SINAPI, cotação do seu escritório ou estimativa, nunca disfarçada). O CSV de cotação sai, é preenchido no escritório e volta para o HTML, reimportando o mesmo arquivo.
+
+Interface em português, espanhol e inglês. Cada mudança no modelo desfaz num só Ctrl+Z.
+
+Vídeo de apresentação: https://youtu.be/zwW0FgguXew"""
+
+es = """Agua fría, agua caliente, desagüe y pluvial dibujados como el arquitecto piensa: tú trazas el eje del tubo y la extensión se encarga del resto.
+
+El eje es el dato; la malla es desechable. Cada ramal guarda el recorrido, el diámetro por tramo y el sistema, así que cambiar el DN en medio del ramal genera solo la reducción correcta, y bifurcar con diámetro distinto genera Y o te con reducción — sin volver a dibujar nada.
+
+Las uniones se detectan por los ángulos del eje, no por preferencia: el par de aristas más colineal es el tramo que pasa, y la que sobra es el ramal — a ~90° es te, a ~45° es Y. La unión que no cierra por diámetro aparece en una lista para resolver con un clic, y nada se convierte en pieza sin tu confirmación. 130 piezas con cotas de fabricante, sólidos huecos y cerrados, en el diámetro que exista en el catálogo.
+
+Los avisos de las NBR 5626, 8160 y 5688 son informativos, nunca bloqueantes: la extensión sugiere, el arquitecto decide.
+
+Cajas sifónicas, cajas de grasas, tapas y desagües vienen dentro de la extensión, con la cobertura correcta para el tamaño del cuerpo.
+
+Termina en un presupuesto de verdad: lista de materiales en HTML y PDF, tubo por DN, pieza por tipo, terminal por tipo — y la procedencia de cada precio declarada (SINAPI, cotización de tu oficina o estimación, nunca disfrazada). El CSV de cotización sale, se llena en la oficina y vuelve al HTML, reimportando el mismo archivo.
+
+Interfaz en portugués, español e inglés. Cada cambio en el modelo se deshace con un solo Ctrl+Z.
+
+Vídeo de presentación: https://youtu.be/zwW0FgguXew"""
+
+en = """Cold water, hot water, drainage and rainwater drawn the way an architect thinks: you trace the pipe axis, and the extension takes care of the rest.
+
+The axis is the data; the mesh is disposable. Every branch keeps its path, its diameter per segment and its system, so changing the DN midway generates the right reducer on its own, and branching with a different diameter generates a Y or a tee with reduction — no redrawing.
+
+Fittings are detected from the axis angles, not from a preference: the most collinear pair of edges is the run, and the one left over is the branch — around 90° becomes a tee, around 45° a Y. A joint that does not close by diameter shows up in a queue you resolve with one click, and nothing becomes a part without your confirmation. 130 parts with manufacturer dimensions, hollow and closed solids, in whatever diameter exists in the catalogue.
+
+The NBR 5626, 8160 and 5688 warnings are informative, never blocking: the extension suggests, the architect decides.
+
+Floor drains, grease traps, covers and gratings ship inside the extension, with the right cover for each body size.
+
+It ends in a real cost estimate: bill of materials in HTML and PDF, pipe by DN, fitting by type, terminal by type — with the origin of every price declared (SINAPI, your office quote or an estimate, never disguised). The quote CSV comes out, is filled in at the office and goes back into the HTML, reimporting the same file.
+
+Interface in Portuguese, Spanish and English. Every change to the model undoes with a single Ctrl+Z.
+
+Presentation video: https://youtu.be/zwW0FgguXew"""
