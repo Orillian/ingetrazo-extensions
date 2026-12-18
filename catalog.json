@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated": "2026-12-18T16:54Z",
+ "generated": "2026-12-18T17:04Z",
  "tags": [
   "analysis",
   "architecture",
@@ -1104,6 +1104,7 @@
    "repository": "https://github.com/ingelibre/ingetrazo/blob/v0.6.6/examples/games/juego_monedas.py",
    "download": "https://raw.githubusercontent.com/ingelibre/ingetrazo/v0.6.6/examples/games/juego_monedas.py",
    "sha256": "136e46ba9b394cdd66d99739a2008996a5c19f1d7575ec144cf20e937f467476",
+   "screenshot": "juego_monedas.webp",
    "ingetrazo": "0.6.6",
    "tags": [
     "gaming",
@@ -1121,7 +1122,9 @@
    },
    "reviewed": false,
    "added_at": "2026-12-18T16:54Z",
-   "updated_at": "2026-12-18T16:54Z"
+   "updated_at": "2026-12-18T16:54Z",
+   "screenshot_sha": "71aeac9c0058b086",
+   "thumb": "juego_monedas.webp"
   },
   {
    "id": "chakkree_tools",
@@ -1712,6 +1715,7 @@
    "repository": "https://github.com/ingelibre/ingetrazo/blob/v0.6.6/examples/games/muro_demolicion.py",
    "download": "https://raw.githubusercontent.com/ingelibre/ingetrazo/v0.6.6/examples/games/muro_demolicion.py",
    "sha256": "b7e2343c2e5d3d112fedfba69e31bac2b9465f1a6fa8a3c2fd2ef037097f2e35",
+   "screenshot": "muro_demolicion.webp",
    "ingetrazo": "0.6.6",
    "tags": [
     "gaming",
@@ -1730,7 +1734,9 @@
    },
    "reviewed": false,
    "added_at": "2026-12-18T16:54Z",
-   "updated_at": "2026-12-18T16:54Z"
+   "updated_at": "2026-12-18T16:54Z",
+   "screenshot_sha": "9417881cf4b42173",
+   "thumb": "muro_demolicion.webp"
   },
   {
    "id": "multi_viewport",
@@ -1919,6 +1925,7 @@
    "repository": "https://github.com/ingelibre/ingetrazo/tree/v0.6.6/examples/extensions/en_vivo",
    "download": "https://raw.githubusercontent.com/ingelibre/ingetrazo/v0.6.6/examples/catalog/en_vivo.zip",
    "sha256": "ee1bfc16fbab6ae55553bbd1959f0baba34030eae6e2d03e108abdd091056d9e",
+   "screenshot": "en_vivo.webp",
    "ingetrazo": "0.6.6",
    "tags": [
     "productivity",
@@ -1937,7 +1944,9 @@
    },
    "reviewed": false,
    "added_at": "2026-12-18T16:54Z",
-   "updated_at": "2026-12-18T16:54Z"
+   "updated_at": "2026-12-18T16:54Z",
+   "screenshot_sha": "65c4289c6044c80c",
+   "thumb": "en_vivo.webp"
   },
   {
    "id": "quick_links",
