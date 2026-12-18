@@ -6,6 +6,7 @@ license = "GPL-3.0-or-later"
 repository = "https://github.com/ingelibre/ingetrazo/blob/v0.6.6/examples/games/juego_monedas.py"
 download = "https://raw.githubusercontent.com/ingelibre/ingetrazo/v0.6.6/examples/games/juego_monedas.py"
 sha256 = "136e46ba9b394cdd66d99739a2008996a5c19f1d7575ec144cf20e937f467476"
+screenshot = "juego_monedas.webp"
 ingetrazo = "0.6.6"
 tags = ["gaming", "education"]
 

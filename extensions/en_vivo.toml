@@ -6,6 +6,7 @@ license = "GPL-3.0-or-later"
 repository = "https://github.com/ingelibre/ingetrazo/tree/v0.6.6/examples/extensions/en_vivo"
 download = "https://raw.githubusercontent.com/ingelibre/ingetrazo/v0.6.6/examples/catalog/en_vivo.zip"
 sha256 = "ee1bfc16fbab6ae55553bbd1959f0baba34030eae6e2d03e108abdd091056d9e"
+screenshot = "en_vivo.webp"
 ingetrazo = "0.6.6"
 tags = ["productivity", "architecture", "education"]
 

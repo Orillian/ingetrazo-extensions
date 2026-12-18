@@ -6,6 +6,7 @@ license = "GPL-3.0-or-later"
 repository = "https://github.com/ingelibre/ingetrazo/blob/v0.6.6/examples/games/muro_demolicion.py"
 download = "https://raw.githubusercontent.com/ingelibre/ingetrazo/v0.6.6/examples/games/muro_demolicion.py"
 sha256 = "b7e2343c2e5d3d112fedfba69e31bac2b9465f1a6fa8a3c2fd2ef037097f2e35"
+screenshot = "muro_demolicion.webp"
 ingetrazo = "0.6.6"
 tags = ["gaming", "physics", "education"]
 
