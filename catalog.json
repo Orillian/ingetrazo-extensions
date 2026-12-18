@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated": "2026-12-16T16:05Z",
+ "generated": "2026-12-18T16:35Z",
  "tags": [
   "analysis",
   "architecture",
@@ -450,13 +450,13 @@
   },
   {
    "id": "plugins_toolbar",
-   "version": "1.32",
+   "version": "3.81",
    "author": "Phillip Edwards (Eddy)",
    "author_url": "https://github.com/eddy-99",
    "license": "GPL-3.0-or-later",
    "repository": "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo",
-   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/467587a91c954d4eaa9f76ebcdab350e99c02fec/plugins/3D_Eddys/ed3d_plugins_toolbar.py",
-   "sha256": "55a1c55f6d4a5840c50ec2b50b8527c2ec76f7680c003bef8c80e7470ec82563",
+   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/bc319657ed94469446171258ebd1b146400347e3/plugins/3D_Eddys/ed3d_plugins_toolbar.py",
+   "sha256": "694a2f19108827b0383d97d1ad293336334cd98cc58266550138eab2a252d5dc",
    "ingetrazo": "0.5.11",
    "tags": [
     "productivity"
@@ -474,7 +474,7 @@
    },
    "reviewed": false,
    "added_at": "2026-11-01T14:54Z",
-   "updated_at": "2026-12-16T16:02Z",
+   "updated_at": "2026-12-18T16:34Z",
    "screenshot_sha": "f8ac91d11b01ea0b",
    "thumb": "plugins_toolbar.webp"
   },
@@ -1035,13 +1035,13 @@
   },
   {
    "id": "ed3d_wagon_loads",
-   "version": "1.6",
+   "version": "1.7",
    "author": "Phillip Edwards (Eddy)",
    "author_url": "https://github.com/eddy-99",
    "license": "GPL-3.0-or-later",
    "repository": "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo",
-   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/f22598d3fd1e5bb9f4c4b5e53215ee7a4a5cd069/plugins/3D_Eddys/ed3d_wagon_loads.py",
-   "sha256": "8ad6668b799f5e4822d2d5893ae589b93ed4ea4d508822ac238dd1ba9b3e5ddc",
+   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/bc319657ed94469446171258ebd1b146400347e3/plugins/3D_Eddys/ed3d_wagon_loads.py",
+   "sha256": "c83eaa22966833651853c83a1ea0c5b9b3826a4699c25db0e175f432db109bb8",
    "ingetrazo": "0.5.11",
    "tags": [
     "fabrication"
@@ -1059,7 +1059,7 @@
    },
    "reviewed": false,
    "added_at": "2026-12-14T17:27Z",
-   "updated_at": "2026-12-14T17:27Z",
+   "updated_at": "2026-12-18T16:34Z",
    "screenshot_sha": "2489685b6ce49665",
    "thumb": "ed3d_wagon_loads.webp"
   },
@@ -2036,13 +2036,13 @@
   },
   {
    "id": "scale_converter",
-   "version": "1.11",
+   "version": "1.29",
    "author": "Phillip Edwards (Eddy)",
    "author_url": "https://github.com/eddy-99",
    "license": "GPL-3.0-or-later",
    "repository": "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo",
-   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/2bb7268c219ed66d640786d141a3c68d13f72427/plugins/3D_Eddys/ed3d_scale_converter.py",
-   "sha256": "c17c6a6335cca9d6b755c9f81e48e752bd9dfd1f1d0e065d5e0de7695cc8c4e4",
+   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/bc319657ed94469446171258ebd1b146400347e3/plugins/3D_Eddys/ed3d_scale_converter.py",
+   "sha256": "2a6b736ece1a461c1cadd63b8285444ee4b667d7949cbb9ba6aab9625c68488a",
    "ingetrazo": "0.5.11",
    "tags": [
     "productivity"
@@ -2060,19 +2060,19 @@
    },
    "reviewed": false,
    "added_at": "2026-11-01T14:54Z",
-   "updated_at": "2026-12-09T23:43Z",
+   "updated_at": "2026-12-18T16:35Z",
    "screenshot_sha": "b087d056d62bc95a",
    "thumb": "scale_converter.webp"
   },
   {
    "id": "brick_block_studio",
-   "version": "2.14",
+   "version": "2.15",
    "author": "Phillip Edwards (Eddy)",
    "author_url": "https://github.com/eddy-99",
    "license": "GPL-3.0-or-later",
    "repository": "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo",
-   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/2bb7268c219ed66d640786d141a3c68d13f72427/plugins/3D_Eddys/ed3d_brick_block_studio.py",
-   "sha256": "39a40ce69d53880c9f5bcc09183baa09326cb8781719d1eeca8277bbe1623298",
+   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/bc319657ed94469446171258ebd1b146400347e3/plugins/3D_Eddys/ed3d_brick_block_studio.py",
+   "sha256": "06846c4b6e4c535e66a9534c88ce0704bb43db8e7bd056b007d4395d6e874724",
    "ingetrazo": "0.5.11",
    "tags": [
     "architecture",
@@ -2091,7 +2091,7 @@
    },
    "reviewed": false,
    "added_at": "2026-11-01T14:54Z",
-   "updated_at": "2026-12-09T23:41Z",
+   "updated_at": "2026-12-18T16:34Z",
    "screenshot_sha": "30b72debad88df1d",
    "thumb": "brick_block_studio.webp"
   },
@@ -2518,13 +2518,13 @@
   },
   {
    "id": "hidraulica",
-   "version": "3.10",
+   "version": "3.11",
    "author": "Alexandre Monteiro Silva",
    "author_url": "https://github.com/lexmonteiroGM",
    "license": "GPL-3.0-or-later",
    "repository": "https://github.com/lexmonteiroGM/ingetrazo-hidraulica",
-   "download": "https://raw.githubusercontent.com/lexmonteiroGM/ingetrazo-hidraulica/v3.10/src/hidraulica.py",
-   "sha256": "81b69a55ea8042f8deb0f7b2a1b29843d1c390b9298d73f782b2c5285266a37d",
+   "download": "https://raw.githubusercontent.com/lexmonteiroGM/ingetrazo-hidraulica/v3.11/src/hidraulica.py",
+   "sha256": "9d253a57c63af54883ae987bf947c92474221cd92d848cc4c1acca590f850fca",
    "ingetrazo": "0.6.4.2",
    "tags": [
     "architecture",
@@ -2542,9 +2542,14 @@
     "es": "Agua fría, caliente, desagüe y pluvial con conexiones detectadas por los ángulos del eje, 130 piezas con cotas de fabricante, cajas sifónicas, IFC y medición con presupuesto.",
     "en": "Cold water, hot water, drainage and rainwater with fittings detected from the axis angles, 130 parts with manufacturer dimensions, floor drains, IFC and a bill of materials with costing."
    },
+   "description": {
+    "pt": "Água fria, água quente, esgoto e pluvial desenhados como o arquiteto pensa: você traça o eixo do tubo, e a extensão cuida do resto.\n\nO eixo é o dado; a malha é descartável. Cada ramal guarda o caminho, a bitola por trecho e o sistema, então mudar o DN no meio do ramal gera sozinho a redução certa, e bifurcar com bitola diferente gera Y ou tê com redução — sem redesenhar nada.\n\nAs conexões são detectadas pelos ângulos do eixo, não por preferência: o par de arestas mais colinear é o trecho que passa, e a que sobra é o ramo — a ~90° vira tê, a ~45° vira Y. Junta que não fecha por bitola aparece numa fila para você resolver com um clique, e nada vira peça sem sua confirmação. 130 peças com cotas de fabricante, sólidos ocos e fechados, na bitola que existir no catálogo.\n\nOs avisos das NBR 5626, 8160 e 5688 são informativos, nunca bloqueantes: a extensão sugere, o arquiteto decide.\n\nCaixas sifonadas, caixas de gordura, tampas e ralos já vêm dentro da extensão, com a cobertura certa para o tamanho do corpo.\n\nFecha num orçamento de verdade: lista de materiais em HTML e PDF, tubo por DN, peça por tipo, terminal por tipo — e a origem de cada preço declarada (SINAPI, cotação do seu escritório ou estimativa, nunca disfarçada). O CSV de cotação sai, é preenchido no escritório e volta para o HTML, reimportando o mesmo arquivo.\n\nInterface em português, espanhol e inglês. Cada mudança no modelo desfaz num só Ctrl+Z.\n\nVídeo de apresentação: https://youtu.be/zwW0FgguXew",
+    "es": "Agua fría, agua caliente, desagüe y pluvial dibujados como el arquitecto piensa: tú trazas el eje del tubo y la extensión se encarga del resto.\n\nEl eje es el dato; la malla es desechable. Cada ramal guarda el recorrido, el diámetro por tramo y el sistema, así que cambiar el DN en medio del ramal genera solo la reducción correcta, y bifurcar con diámetro distinto genera Y o te con reducción — sin volver a dibujar nada.\n\nLas uniones se detectan por los ángulos del eje, no por preferencia: el par de aristas más colineal es el tramo que pasa, y la que sobra es el ramal — a ~90° es te, a ~45° es Y. La unión que no cierra por diámetro aparece en una lista para resolver con un clic, y nada se convierte en pieza sin tu confirmación. 130 piezas con cotas de fabricante, sólidos huecos y cerrados, en el diámetro que exista en el catálogo.\n\nLos avisos de las NBR 5626, 8160 y 5688 son informativos, nunca bloqueantes: la extensión sugiere, el arquitecto decide.\n\nCajas sifónicas, cajas de grasas, tapas y desagües vienen dentro de la extensión, con la cobertura correcta para el tamaño del cuerpo.\n\nTermina en un presupuesto de verdad: lista de materiales en HTML y PDF, tubo por DN, pieza por tipo, terminal por tipo — y la procedencia de cada precio declarada (SINAPI, cotización de tu oficina o estimación, nunca disfrazada). El CSV de cotización sale, se llena en la oficina y vuelve al HTML, reimportando el mismo archivo.\n\nInterfaz en portugués, español e inglés. Cada cambio en el modelo se deshace con un solo Ctrl+Z.\n\nVídeo de presentación: https://youtu.be/zwW0FgguXew",
+    "en": "Cold water, hot water, drainage and rainwater drawn the way an architect thinks: you trace the pipe axis, and the extension takes care of the rest.\n\nThe axis is the data; the mesh is disposable. Every branch keeps its path, its diameter per segment and its system, so changing the DN midway generates the right reducer on its own, and branching with a different diameter generates a Y or a tee with reduction — no redrawing.\n\nFittings are detected from the axis angles, not from a preference: the most collinear pair of edges is the run, and the one left over is the branch — around 90° becomes a tee, around 45° a Y. A joint that does not close by diameter shows up in a queue you resolve with one click, and nothing becomes a part without your confirmation. 130 parts with manufacturer dimensions, hollow and closed solids, in whatever diameter exists in the catalogue.\n\nThe NBR 5626, 8160 and 5688 warnings are informative, never blocking: the extension suggests, the architect decides.\n\nFloor drains, grease traps, covers and gratings ship inside the extension, with the right cover for each body size.\n\nIt ends in a real cost estimate: bill of materials in HTML and PDF, pipe by DN, fitting by type, terminal by type — with the origin of every price declared (SINAPI, your office quote or an estimate, never disguised). The quote CSV comes out, is filled in at the office and goes back into the HTML, reimporting the same file.\n\nInterface in Portuguese, Spanish and English. Every change to the model undoes with a single Ctrl+Z.\n\nPresentation video: https://youtu.be/zwW0FgguXew"
+   },
    "reviewed": false,
    "added_at": "2026-12-12T04:29Z",
-   "updated_at": "2026-12-16T16:00Z",
+   "updated_at": "2026-12-18T16:35Z",
    "screenshot_sha": "c73d2bfa226d7e00",
    "thumb": "hidraulica.webp"
   },
@@ -2833,6 +2838,37 @@
    "updated_at": "2026-11-22T08:02Z",
    "screenshot_sha": "9cb51d8a1baf1f61",
    "thumb": "print3d.webp"
+  },
+  {
+   "id": "ed3d_industrial_pipework",
+   "version": "2.6",
+   "author": "Phillip Edwards (Eddy)",
+   "author_url": "https://github.com/eddy-99",
+   "license": "GPL-3.0-or-later",
+   "repository": "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo",
+   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/bc319657ed94469446171258ebd1b146400347e3/plugins/3D_Eddys/ed3d_industrial_pipework.py",
+   "sha256": "5877e9262bd25ea549bd4b1df5d0fac8f0145974d5c9c5e9d7c59b5c0439dd70",
+   "ingetrazo": "0.5.11",
+   "tags": [
+    "architecture",
+    "fabrication"
+   ],
+   "screenshot": "ed3d_industrial_pipework.webp",
+   "name": {
+    "es": "Industria y patio 3D",
+    "en": "3D Industrial & Yard",
+    "pt": "Indústria e pátio 3D"
+   },
+   "summary": {
+    "es": "Tuberías a lo largo de una línea con válvulas, bridas y bombas, calderas y más de 90 piezas de taller, patio y gasolinera. Añada piezas de componentes de IngeTrazo o sus propios modelos STL.",
+    "en": "Pipe runs along a line with valves, flanges and pumps, boilers and over 90 workshop, yard and forecourt parts. Add parts from IngeTrazo's components or your own STL models.",
+    "pt": "Tubagens ao longo de uma linha com válvulas, flanges e bombas, caldeiras e mais de 90 peças de oficina, pátio e posto. Junte peças dos componentes do IngeTrazo ou os seus modelos STL."
+   },
+   "reviewed": false,
+   "added_at": "2026-12-18T16:35Z",
+   "updated_at": "2026-12-18T16:35Z",
+   "screenshot_sha": "0a561d295dc56617",
+   "thumb": "ed3d_industrial_pipework.webp"
   },
   {
    "id": "ingefloor",
@@ -3582,6 +3618,37 @@
    "thumb": "igz_moverot.webp"
   },
   {
+   "id": "ed3d_furniture",
+   "version": "2.0",
+   "author": "Phillip Edwards (Eddy)",
+   "author_url": "https://github.com/eddy-99",
+   "license": "GPL-3.0-or-later",
+   "repository": "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo",
+   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/bc319657ed94469446171258ebd1b146400347e3/plugins/3D_Eddys/ed3d_furniture.py",
+   "sha256": "9fe35ebe6f2c9fb0154c1df6d649d108c446faf10b0adde6da38fbe6f3ee3ff9",
+   "ingetrazo": "0.5.11",
+   "tags": [
+    "architecture",
+    "fabrication"
+   ],
+   "screenshot": "ed3d_furniture.webp",
+   "name": {
+    "es": "Muebles y accesorios 3D",
+    "en": "3D Furniture & Fittings",
+    "pt": "Mobiliário e acessórios 3D"
+   },
+   "summary": {
+    "es": "Sillas, mesas, relojes, cabinas telefónicas, buzones, inodoros y menaje para casa, estación y calle, a cualquier escala. Guárdelos en sus componentes o añada sus propios modelos STL.",
+    "en": "Chairs, tables, clocks, phone boxes, post boxes, toilets and kitchen things for the house, station and street, any scale. Save them to your components or add your own STL models.",
+    "pt": "Cadeiras, mesas, relógios, cabines telefónicas, marcos do correio, sanitários e loiça para casa, estação e rua, qualquer escala. Guarde-os nos componentes ou junte os seus modelos STL."
+   },
+   "reviewed": false,
+   "added_at": "2026-12-18T16:35Z",
+   "updated_at": "2026-12-18T16:35Z",
+   "screenshot_sha": "9e0df1286386085a",
+   "thumb": "ed3d_furniture.webp"
+  },
+  {
    "id": "ingetrazo_multiview",
    "version": "1.0.6",
    "author": "aashishzharbade-arch",
@@ -3610,13 +3677,13 @@
   },
   {
    "id": "realistic_wall",
-   "version": "1.2",
+   "version": "5.4",
    "author": "Phillip Edwards (Eddy)",
    "author_url": "https://github.com/eddy-99",
    "license": "GPL-3.0-or-later",
    "repository": "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo",
-   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/467587a91c954d4eaa9f76ebcdab350e99c02fec/plugins/3D_Eddys/ed3d_realistic_wall.py",
-   "sha256": "f302c58322961b5a6f4c9e50f564224d0934cb8060423c0af059506e5f0a3fd3",
+   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/bc319657ed94469446171258ebd1b146400347e3/plugins/3D_Eddys/ed3d_realistic_wall.py",
+   "sha256": "44a8fc4c92a6dad6d278ec44dfb5b3b5167752d85df18834f4a746628bad83f9",
    "ingetrazo": "0.5.11",
    "tags": [
     "architecture"
@@ -3634,7 +3701,7 @@
    },
    "reviewed": false,
    "added_at": "2026-12-01T20:48Z",
-   "updated_at": "2026-12-16T16:03Z",
+   "updated_at": "2026-12-18T16:35Z",
    "screenshot_sha": "30c198b720f665c2",
    "thumb": "realistic_wall.webp"
   },
@@ -3762,6 +3829,34 @@
    "updated_at": "2026-12-06T20:32Z",
    "screenshot_sha": "f885f0ae7063a98c",
    "thumb": "igz_navcube.webp"
+  },
+  {
+   "id": "gamepad_nav",
+   "version": "0.2.0",
+   "author": "G. Andreotti",
+   "author_url": "https://github.com/joejivaros",
+   "license": "GPL-3.0-or-later",
+   "repository": "https://github.com/joejivaros/Plugin",
+   "download": "https://github.com/joejivaros/Plugin/releases/download/gamepad_nav-v0.2.0/gamepad_nav-v0.2.0.zip",
+   "sha256": "cc0f7512a8261d6dfc24de2c78ab8f070e93f0c1c3c326b3fa37e23729fb27e1",
+   "ingetrazo": "0.6.5.1",
+   "tags": [
+    "productivity",
+    "architecture"
+   ],
+   "name": {
+    "en": "Gamepad Navigation",
+    "es": "Navegación con mando",
+    "pt": "Navegação com controle"
+   },
+   "summary": {
+    "en": "Walk through the model, look around, orbit and step through the scenes with a game controller (PS4 or Xbox-type) on Windows, Linux and macOS, with walls and stairs as in Walk.",
+    "es": "Recorra el modelo, mire alrededor, orbite y pase de una escena a otra con un mando de juego (PS4 o tipo Xbox) en Windows, Linux y macOS, con paredes y escaleras como en Caminar.",
+    "pt": "Percorra o modelo, olhe ao redor, orbite e passe pelas cenas com um controle de jogo (PS4 ou tipo Xbox) no Windows, Linux e macOS, com paredes e escadas como em Caminhar."
+   },
+   "reviewed": false,
+   "added_at": "2026-12-18T16:34Z",
+   "updated_at": "2026-12-18T16:34Z"
   },
   {
    "id": "mac_trackpad_navigation",
@@ -4158,13 +4253,13 @@
   },
   {
    "id": "bridges_arches",
-   "version": "1.5",
+   "version": "1.46",
    "author": "Phillip Edwards (Eddy)",
    "author_url": "https://github.com/eddy-99",
    "license": "GPL-3.0-or-later",
    "repository": "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo",
-   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/467587a91c954d4eaa9f76ebcdab350e99c02fec/plugins/3D_Eddys/ed3d_bridges_arches.py",
-   "sha256": "98c7d6c3ceeb19c959b1dc7c2d8b68c6b9b0c837ec47d949fe6e048a121d61a1",
+   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/bc319657ed94469446171258ebd1b146400347e3/plugins/3D_Eddys/ed3d_bridges_arches.py",
+   "sha256": "f34e42a88882ea469afb27e7dc92301650f30772c17e054cb7c04e63de59b9c1",
    "ingetrazo": "0.5.11",
    "tags": [
     "architecture"
@@ -4182,7 +4277,7 @@
    },
    "reviewed": false,
    "added_at": "2026-11-29T09:29Z",
-   "updated_at": "2026-12-16T16:02Z",
+   "updated_at": "2026-12-18T16:35Z",
    "screenshot_sha": "f0d99573bf80e88c",
    "thumb": "bridges_arches.webp"
   },
@@ -4279,13 +4374,13 @@
   },
   {
    "id": "render_studio",
-   "version": "0.35.0",
+   "version": "0.36.0",
    "author": "moominot",
    "author_url": "https://github.com/moominot",
    "license": "GPL-3.0-or-later",
    "repository": "https://github.com/moominot/ingetrazo-render-studio",
-   "download": "https://github.com/moominot/ingetrazo-render-studio/releases/download/v0.35.0/render_studio-0.35.0.zip",
-   "sha256": "c04e58e9459c6cc5281a9ccddbc2b57503febed2a6e96bd0b7e46f63f75c2490",
+   "download": "https://github.com/moominot/ingetrazo-render-studio/releases/download/v0.36.0/render_studio-0.36.0.zip",
+   "sha256": "620153b5732fcfcab770da532e70ba092cd6deb2ecd1fd29d9e42a27f1892ef1",
    "ingetrazo": "0.6.2.1",
    "tags": [
     "rendering",
@@ -4307,9 +4402,37 @@
    },
    "reviewed": false,
    "added_at": "2026-11-22T23:34Z",
-   "updated_at": "2026-12-16T15:59Z",
+   "updated_at": "2026-12-18T16:35Z",
    "screenshot_sha": "c58f5d43a76ac65f",
    "thumb": "render_studio.webp"
+  },
+  {
+   "id": "visita_virtual",
+   "version": "0.5.0",
+   "author": "moominot",
+   "author_url": "https://github.com/moominot",
+   "license": "GPL-3.0-or-later",
+   "repository": "https://github.com/moominot/ingetrazo-render-studio-tour",
+   "download": "https://github.com/moominot/ingetrazo-render-studio-tour/releases/download/v0.5.0/render_studio_360_tour-0.5.0.zip",
+   "sha256": "33cf8423fecdfc3db0296315e01770b0917a32d1d97ab35637f6a48a2b784715",
+   "ingetrazo": "0.6.2.1",
+   "tags": [
+    "rendering",
+    "architecture"
+   ],
+   "name": {
+    "es": "Render Studio 360 Tour",
+    "en": "Render Studio 360 Tour",
+    "pt": "Render Studio 360 Tour"
+   },
+   "summary": {
+    "es": "Marca puntos de vista en el modelo, Render Studio hace panorámicas 360° de cada uno y se exporta una visita virtual en un solo HTML: zonas con plano, enlaces entre puntos y etiquetas con texto, imágenes y vídeos. Requiere Render Studio.",
+    "en": "Mark viewpoints on the model, Render Studio renders a 360° panorama of each, and you export a virtual tour as one HTML file: zones with maps, links between points, and labels with text, pictures and videos. Needs Render Studio.",
+    "pt": "Marque pontos de vista no modelo, o Render Studio gera panoramas 360° de cada um e exporta-se uma visita virtual num único HTML: zonas com planta, ligações entre pontos e etiquetas com texto, imagens e vídeos. Requer o Render Studio."
+   },
+   "reviewed": false,
+   "added_at": "2026-12-18T16:35Z",
+   "updated_at": "2026-12-18T16:35Z"
   },
   {
    "id": "asset_manager",
@@ -4560,13 +4683,13 @@
   },
   {
    "id": "simetria",
-   "version": "1.1.1",
+   "version": "1.3.0",
    "author": "NoobDev",
    "author_url": "https://github.com/FernandoSilvaC",
    "license": "MIT",
    "repository": "https://github.com/FernandoSilvaC/ingetrazo-simetria",
-   "download": "https://github.com/FernandoSilvaC/ingetrazo-simetria/releases/download/v1.1.1/Simetria_IngeTrazo_v1.1.1.zip",
-   "sha256": "970c8c2c723da2ad9cb7d8b8e02d0e2d0b73fdac478eb4cc3c614c8aaa5d22a9",
+   "download": "https://github.com/FernandoSilvaC/ingetrazo-simetria/releases/download/v1.3.0/Simetria_IngeTrazo_v1.3.0.zip",
+   "sha256": "3f63ecb6b75738b954c9c860989967d7a3bb89b81195ac95e79e495dcb0283e9",
    "ingetrazo": "0.6.5",
    "tags": [
     "productivity",
@@ -4585,7 +4708,7 @@
    },
    "reviewed": false,
    "added_at": "2026-12-16T16:00Z",
-   "updated_at": "2026-12-16T16:00Z",
+   "updated_at": "2026-12-18T16:35Z",
    "screenshot_sha": "e99044431e51e543",
    "thumb": "simetria.webp"
   },
