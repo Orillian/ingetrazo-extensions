@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated": "2026-12-18T16:35Z",
+ "generated": "2026-12-18T16:54Z",
  "tags": [
   "analysis",
   "architecture",
@@ -8,8 +8,10 @@
   "drawing",
   "education",
   "fabrication",
+  "gaming",
   "import-export",
   "other",
+  "physics",
   "productivity",
   "rendering",
   "structures",
@@ -1094,6 +1096,34 @@
    "thumb": "signs.webp"
   },
   {
+   "id": "juego_monedas",
+   "version": "0.6.6",
+   "author": "IngeTrazo",
+   "author_url": "https://github.com/ingelibre",
+   "license": "GPL-3.0-or-later",
+   "repository": "https://github.com/ingelibre/ingetrazo/blob/v0.6.6/examples/games/juego_monedas.py",
+   "download": "https://raw.githubusercontent.com/ingelibre/ingetrazo/v0.6.6/examples/games/juego_monedas.py",
+   "sha256": "136e46ba9b394cdd66d99739a2008996a5c19f1d7575ec144cf20e937f467476",
+   "ingetrazo": "0.6.6",
+   "tags": [
+    "gaming",
+    "education"
+   ],
+   "name": {
+    "es": "Caza de monedas",
+    "en": "Coin hunt",
+    "pt": "Caça às moedas"
+   },
+   "summary": {
+    "es": "Un juego pequeño en tu propio modelo: una bola recoge monedas contra reloj, sube gradas, choca con los muros y empuja una caja, con teclado o mando. Es la plantilla para hacer tu juego.",
+    "en": "A small game in your own model: a ball collects coins before time runs out, climbs steps, stops at walls and pushes a crate, with keyboard or game pad. It is the template to make your own game; the model never changes.",
+    "pt": "Um pequeno jogo dentro do seu próprio modelo: uma bola recolhe moedas antes que o tempo acabe, sobe degraus, para nas paredes e empurra uma caixa, com teclado ou controle. É o modelo para fazer o seu próprio jogo; o modelo nunca muda."
+   },
+   "reviewed": false,
+   "added_at": "2026-12-18T16:54Z",
+   "updated_at": "2026-12-18T16:54Z"
+  },
+  {
    "id": "chakkree_tools",
    "version": "0.1.0",
    "author": "Chakkree Tiyawongsuwan & PRIDA-TAKON",
@@ -1674,6 +1704,35 @@
    "thumb": "photo_to_building.webp"
   },
   {
+   "id": "muro_demolicion",
+   "version": "0.6.6",
+   "author": "IngeTrazo",
+   "author_url": "https://github.com/ingelibre",
+   "license": "GPL-3.0-or-later",
+   "repository": "https://github.com/ingelibre/ingetrazo/blob/v0.6.6/examples/games/muro_demolicion.py",
+   "download": "https://raw.githubusercontent.com/ingelibre/ingetrazo/v0.6.6/examples/games/muro_demolicion.py",
+   "sha256": "b7e2343c2e5d3d112fedfba69e31bac2b9465f1a6fa8a3c2fd2ef037097f2e35",
+   "ingetrazo": "0.6.6",
+   "tags": [
+    "gaming",
+    "physics",
+    "education"
+   ],
+   "name": {
+    "es": "Demolición de muro",
+    "en": "Wall demolition",
+    "pt": "Demolição de muro"
+   },
+   "summary": {
+    "es": "Un muro de 247 bloques y una grúa con bola de demolición en tu modelo: derríbalo con la bola, lanzando bolas o con una explosión, y mira caer los escombros con física real. Necesita el motor Rust.",
+    "en": "A 247-block wall and a crane with a wrecking ball in your model: bring it down with the ball, by throwing balls or with an explosion, and watch the rubble fall with real physics. Needs the Rust engine.",
+    "pt": "Um muro de 247 blocos e um guindaste com bola de demolição no seu modelo: derrube-o com a bola, lançando bolas ou com uma explosão, e veja os escombros caírem com física real. Precisa do motor Rust."
+   },
+   "reviewed": false,
+   "added_at": "2026-12-18T16:54Z",
+   "updated_at": "2026-12-18T16:54Z"
+  },
+  {
    "id": "multi_viewport",
    "version": "1.0.1",
    "author": "archimades27",
@@ -1850,6 +1909,35 @@
    "updated_at": "2026-12-09T23:41Z",
    "screenshot_sha": "0b6edbd34ae4034f",
    "thumb": "ed3d_joint_push_pull.webp"
+  },
+  {
+   "id": "en_vivo",
+   "version": "0.6.6",
+   "author": "IngeTrazo",
+   "author_url": "https://github.com/ingelibre",
+   "license": "GPL-3.0-or-later",
+   "repository": "https://github.com/ingelibre/ingetrazo/tree/v0.6.6/examples/extensions/en_vivo",
+   "download": "https://raw.githubusercontent.com/ingelibre/ingetrazo/v0.6.6/examples/catalog/en_vivo.zip",
+   "sha256": "ee1bfc16fbab6ae55553bbd1959f0baba34030eae6e2d03e108abdd091056d9e",
+   "ingetrazo": "0.6.6",
+   "tags": [
+    "productivity",
+    "architecture",
+    "education"
+   ],
+   "name": {
+    "es": "En vivo",
+    "en": "Live",
+    "pt": "Ao vivo"
+   },
+   "summary": {
+    "es": "Comparte el modelo que dibujas con un enlace secreto en tu red: los invitados lo ven cambiar en su navegador, siguen tu cámara o recorren solos, y conversan contigo en un chat. Viene instalada.",
+    "en": "Share the model you are drawing with a secret link on your network: guests watch it change in their browser, follow your camera or walk on their own, and talk with you in a chat. Comes installed.",
+    "pt": "Compartilhe o modelo que você desenha com um link secreto na sua rede: os convidados o veem mudar no navegador, seguem sua câmera ou passeiam sozinhos e conversam com você num chat. Vem instalada."
+   },
+   "reviewed": false,
+   "added_at": "2026-12-18T16:54Z",
+   "updated_at": "2026-12-18T16:54Z"
   },
   {
    "id": "quick_links",
