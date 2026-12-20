@@ -1,0 +1,27 @@
+id = "face_properties"
+version = "0.1"
+author = "jorge y gpt"
+
+license = "MIT"
+
+repository = "https://github.com/j-or-ge/ingetrazo-face-properties"
+
+download = "https://raw.githubusercontent.com/j-or-ge/ingetrazo-face-properties/v0.1/face_properties.py"
+
+sha256 = "e5c0819b074ff40e55da20e0c279549158670c6038bb0efccbacd8faeb65fb61"
+ingetrazo = "0.6.4.2"
+
+tags = ["structures"]
+
+# Optional: a picture in screenshots/ (png, jpg or webp, under 600 KB, ~1200×750).
+# screenshot = "my_extension.png"
+
+[name]
+es = "Propiedades de una sección"
+en = "Face properties"
+pt = "Propriedades da face"
+
+[summary]   # one or two sentences, up to 240 characters
+es = "Calcula el centroide, los momentos de inercia, los módulos resistentes, los radios de giro, etc., de la cara seleccionada."
+en = "Calculates centroid, moments of inertia, section moduli, radii of gyration, ... of selected face."
+pt = "Calcula o centroide, os momentos de inércia, os módulos de resistência, os raios de giração, etc., da face selecionada.."
