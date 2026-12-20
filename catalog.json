@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated": "2026-12-20T05:05Z",
+ "generated": "2026-12-20T05:06Z",
  "tags": [
   "analysis",
   "architecture",
@@ -4347,6 +4347,32 @@
    "updated_at": "2026-12-16T16:04Z",
    "screenshot_sha": "92a5897b5c620f42",
    "thumb": "floor_plan.webp"
+  },
+  {
+   "id": "face_properties",
+   "version": "0.1",
+   "author": "jorge y gpt",
+   "license": "MIT",
+   "repository": "https://github.com/j-or-ge/ingetrazo-face-properties",
+   "download": "https://raw.githubusercontent.com/j-or-ge/ingetrazo-face-properties/v0.1/face_properties.py",
+   "sha256": "e5c0819b074ff40e55da20e0c279549158670c6038bb0efccbacd8faeb65fb61",
+   "ingetrazo": "0.6.4.2",
+   "tags": [
+    "structures"
+   ],
+   "name": {
+    "es": "Propiedades de una sección",
+    "en": "Face properties",
+    "pt": "Propriedades da face"
+   },
+   "summary": {
+    "es": "Calcula el centroide, los momentos de inercia, los módulos resistentes, los radios de giro, etc., de la cara seleccionada.",
+    "en": "Calculates centroid, moments of inertia, section moduli, radii of gyration, ... of selected face.",
+    "pt": "Calcula o centroide, os momentos de inércia, os módulos de resistência, os raios de giração, etc., da face selecionada.."
+   },
+   "reviewed": false,
+   "added_at": "2026-12-20T05:05Z",
+   "updated_at": "2026-12-20T05:05Z"
   },
   {
    "id": "proxy_tool",
