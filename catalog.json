@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated": "2026-12-20T05:04Z",
+ "generated": "2026-12-20T05:05Z",
  "tags": [
   "analysis",
   "architecture",
@@ -326,13 +326,13 @@
   },
   {
    "id": "archxq_it_lite",
-   "version": "0.17.0",
+   "version": "0.18.0",
    "author": "Orlando Souza · XQ",
    "author_url": "https://github.com/equipexq",
    "license": "GPL-3.0-or-later",
    "repository": "https://github.com/equipexq/archxq-it-lite",
-   "download": "https://github.com/equipexq/archxq-it-lite/releases/download/v0.17.0/archxq_it_lite-v0.17.0.zip",
-   "sha256": "c473079ec49425f12e3ef5f36d3fdd05e07324286d86db7d8cd1070ca70fd2ee",
+   "download": "https://github.com/equipexq/archxq-it-lite/releases/download/v0.18.0/archxq_it_lite-v0.18.0.zip",
+   "sha256": "46a40357d1942d9ba0260442e41e39d3816beda82f2c9489840d083a69593555",
    "ingetrazo": "0.5.8",
    "tags": [
     "architecture",
@@ -353,7 +353,7 @@
    },
    "reviewed": false,
    "added_at": "2026-10-04T22:30Z",
-   "updated_at": "2026-12-03T17:40Z",
+   "updated_at": "2026-12-20T05:05Z",
    "screenshot_sha": "14add5f2868a6a03",
    "thumb": "archxq_it.webp"
   },
@@ -1977,6 +1977,37 @@
    "updated_at": "2026-12-09T23:42Z",
    "screenshot_sha": "127b584e4740ef69",
    "thumb": "quick_links.webp"
+  },
+  {
+   "id": "ed3d_age_it",
+   "version": "4.6",
+   "author": "Phillip Edwards (Eddy)",
+   "author_url": "https://github.com/eddy-99",
+   "license": "GPL-3.0-or-later",
+   "repository": "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo",
+   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/1c9a2c8cb2a74d430197eaa871833e1da3b35e6d/plugins/3D_Eddys/ed3d_age_it.py",
+   "sha256": "90fa4eec0ddb8e4b4cc05e884b0b0b48c2e91f55aaa8e7c6a2fcce3bab807c1e",
+   "ingetrazo": "0.5.11",
+   "tags": [
+    "architecture",
+    "fabrication"
+   ],
+   "screenshot": "ed3d_age_it.webp",
+   "name": {
+    "es": "Envejecer 3D",
+    "en": "3D Age It",
+    "pt": "Envelhecer 3D"
+   },
+   "summary": {
+    "es": "Envejece edificios y puentes para imprimir: cinco niveles, de ligeramente desgastado a ruina bombardeada, con pizarras caídas, ladrillos rotos, grietas, tejados hundidos, derrumbes y escombros. Se hace en Blender, que debe estar instalado.",
+    "en": "Ages buildings and bridges ready to print: five levels from Lightly weathered to Blitzed ruin, with slipped slates, broken bricks, cracks, sagging roofs, collapses and rubble. Done in Blender, which must be installed.",
+    "pt": "Envelhece edifícios e pontes prontos a imprimir: cinco níveis, de ligeiramente gasto a ruína bombardeada, com ardósias caídas, tijolos partidos, fendas, telhados abatidos, derrocadas e entulho. Feito no Blender, que tem de estar instalado."
+   },
+   "reviewed": false,
+   "added_at": "2026-12-20T05:05Z",
+   "updated_at": "2026-12-20T05:05Z",
+   "screenshot_sha": "0e43f688de629f65",
+   "thumb": "ed3d_age_it.webp"
   },
   {
    "id": "wrap",
