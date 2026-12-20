@@ -1,0 +1,21 @@
+id = "ed3d_age_it"
+version = "4.6"
+author = "Phillip Edwards (Eddy)"
+author_url = "https://github.com/eddy-99"
+license = "GPL-3.0-or-later"
+repository = "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo"
+download = "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/1c9a2c8cb2a74d430197eaa871833e1da3b35e6d/plugins/3D_Eddys/ed3d_age_it.py"
+sha256 = "90fa4eec0ddb8e4b4cc05e884b0b0b48c2e91f55aaa8e7c6a2fcce3bab807c1e"
+ingetrazo = "0.5.11"
+tags = ["architecture", "fabrication"]
+screenshot = "ed3d_age_it.webp"
+
+[name]
+es = "Envejecer 3D"
+en = "3D Age It"
+pt = "Envelhecer 3D"
+
+[summary]
+es = "Envejece edificios y puentes para imprimir: cinco niveles, de ligeramente desgastado a ruina bombardeada, con pizarras caídas, ladrillos rotos, grietas, tejados hundidos, derrumbes y escombros. Se hace en Blender, que debe estar instalado."
+en = "Ages buildings and bridges ready to print: five levels from Lightly weathered to Blitzed ruin, with slipped slates, broken bricks, cracks, sagging roofs, collapses and rubble. Done in Blender, which must be installed."
+pt = "Envelhece edifícios e pontes prontos a imprimir: cinco níveis, de ligeiramente gasto a ruína bombardeada, com ardósias caídas, tijolos partidos, fendas, telhados abatidos, derrocadas e entulho. Feito no Blender, que tem de estar instalado."
