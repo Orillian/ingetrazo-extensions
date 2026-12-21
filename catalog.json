@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated": "2026-12-20T05:06Z",
+ "generated": "2026-12-21T15:58Z",
  "tags": [
   "analysis",
   "architecture",
@@ -1006,13 +1006,13 @@
   },
   {
    "id": "layers_colours",
-   "version": "1.9",
+   "version": "5.33",
    "author": "Phillip Edwards (Eddy)",
    "author_url": "https://github.com/eddy-99",
    "license": "GPL-3.0-or-later",
    "repository": "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo",
-   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/a0701db516f0fc7155d792e4c70f65aa3ffa6214/plugins/3D_Eddys/ed3d_layers_colours.py",
-   "sha256": "ef5ee985ad3c7dfa9a3f6102cc6173a10849b2d9ea5ca3c4ef83b72b820c8b50",
+   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/2f216007e7d47fd6cc2c32fb5c1e4d67649ec004/plugins/3D_Eddys/ed3d_layers_colours.py",
+   "sha256": "1c5ada857864a50539070f369af31d50ff9a726e69f48b7271314595c7ac6894",
    "ingetrazo": "0.5.11",
    "tags": [
     "productivity",
@@ -1031,7 +1031,7 @@
    },
    "reviewed": false,
    "added_at": "2026-11-14T17:46Z",
-   "updated_at": "2026-12-12T04:22Z",
+   "updated_at": "2026-12-21T15:57Z",
    "screenshot_sha": "6df771eb5f3c7bba",
    "thumb": "layers_colours.webp"
   },
@@ -1617,13 +1617,13 @@
   },
   {
    "id": "ed3d_bend",
-   "version": "1.0",
+   "version": "3.0",
    "author": "Phillip Edwards (Eddy)",
    "author_url": "https://github.com/eddy-99",
    "license": "GPL-3.0-or-later",
    "repository": "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo",
-   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/f22598d3fd1e5bb9f4c4b5e53215ee7a4a5cd069/plugins/3D_Eddys/ed3d_bend.py",
-   "sha256": "c9f073985e6cb78c7455b76c810b1c7d5101915deaa17c32a28742030799dca5",
+   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/2f216007e7d47fd6cc2c32fb5c1e4d67649ec004/plugins/3D_Eddys/ed3d_bend.py",
+   "sha256": "8be67d8ee9907a78e8902efd3f95c91f5da8d88e4d0bdc2480386d16f1fea50b",
    "ingetrazo": "0.5.11",
    "tags": [
     "drawing"
@@ -1641,7 +1641,7 @@
    },
    "reviewed": false,
    "added_at": "2026-12-14T17:26Z",
-   "updated_at": "2026-12-14T17:26Z",
+   "updated_at": "2026-12-21T15:57Z",
    "screenshot_sha": "9368ac01b65444e4",
    "thumb": "ed3d_bend.webp"
   },
@@ -2194,13 +2194,13 @@
   },
   {
    "id": "brick_block_studio",
-   "version": "2.15",
+   "version": "2.16",
    "author": "Phillip Edwards (Eddy)",
    "author_url": "https://github.com/eddy-99",
    "license": "GPL-3.0-or-later",
    "repository": "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo",
-   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/bc319657ed94469446171258ebd1b146400347e3/plugins/3D_Eddys/ed3d_brick_block_studio.py",
-   "sha256": "06846c4b6e4c535e66a9534c88ce0704bb43db8e7bd056b007d4395d6e874724",
+   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/2f216007e7d47fd6cc2c32fb5c1e4d67649ec004/plugins/3D_Eddys/ed3d_brick_block_studio.py",
+   "sha256": "2662d9912b0086cd518fe63def9fb57ab130b94d9b0adc0a4b8237b0e5db8a42",
    "ingetrazo": "0.5.11",
    "tags": [
     "architecture",
@@ -2219,7 +2219,7 @@
    },
    "reviewed": false,
    "added_at": "2026-11-01T14:54Z",
-   "updated_at": "2026-12-18T16:34Z",
+   "updated_at": "2026-12-21T15:57Z",
    "screenshot_sha": "30b72debad88df1d",
    "thumb": "brick_block_studio.webp"
   },
@@ -2551,13 +2551,13 @@
   },
   {
    "id": "ed3d_farm_industrial",
-   "version": "1.1",
+   "version": "1.5",
    "author": "Phillip Edwards (Eddy)",
    "author_url": "https://github.com/eddy-99",
    "license": "GPL-3.0-or-later",
    "repository": "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo",
-   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/2bb7268c219ed66d640786d141a3c68d13f72427/plugins/3D_Eddys/ed3d_farm_industrial.py",
-   "sha256": "ec3ccc3ed319c0518d2d2914a3877e845b67c51e6ae01addcd5525d126b8eef7",
+   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/2f216007e7d47fd6cc2c32fb5c1e4d67649ec004/plugins/3D_Eddys/ed3d_farm_industrial.py",
+   "sha256": "9aa11ba9f7a80dfb44b26e149ed26265a901e4b4cd1b7223658c1b4a1740ae2b",
    "ingetrazo": "0.5.11",
    "tags": [
     "architecture",
@@ -2576,7 +2576,7 @@
    },
    "reviewed": false,
    "added_at": "2026-12-06T20:30Z",
-   "updated_at": "2026-12-09T23:41Z",
+   "updated_at": "2026-12-21T15:57Z",
    "screenshot_sha": "0431fa7a80cc3faa",
    "thumb": "ed3d_farm_industrial.webp"
   },
@@ -4528,13 +4528,13 @@
   },
   {
    "id": "render_studio",
-   "version": "0.36.0",
+   "version": "0.37.0",
    "author": "moominot",
    "author_url": "https://github.com/moominot",
    "license": "GPL-3.0-or-later",
    "repository": "https://github.com/moominot/ingetrazo-render-studio",
-   "download": "https://github.com/moominot/ingetrazo-render-studio/releases/download/v0.36.0/render_studio-0.36.0.zip",
-   "sha256": "620153b5732fcfcab770da532e70ba092cd6deb2ecd1fd29d9e42a27f1892ef1",
+   "download": "https://github.com/moominot/ingetrazo-render-studio/releases/download/v0.37.0/render_studio-0.37.0.zip",
+   "sha256": "a238eca2c57a254a2a06eb9bfcb8fb970185c90577a5b187bf303081c21c11ad",
    "ingetrazo": "0.6.2.1",
    "tags": [
     "rendering",
@@ -4556,7 +4556,7 @@
    },
    "reviewed": false,
    "added_at": "2026-11-22T23:34Z",
-   "updated_at": "2026-12-18T16:35Z",
+   "updated_at": "2026-12-21T15:57Z",
    "screenshot_sha": "c58f5d43a76ac65f",
    "thumb": "render_studio.webp"
   },
