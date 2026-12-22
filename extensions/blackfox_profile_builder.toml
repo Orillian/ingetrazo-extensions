@@ -3,9 +3,9 @@ version = "1.0.0"
 author = "David Mavrov"
 author_url = "https://github.com/davidsmavrov-debug"
 license = "GPL-3.0-only"
-repository = "https://github.com/davidsmavrov-debug/BlackFox-CAD/tree/bd090268fdfbffb3a482933034f1511376afd16b/IngeTrazo%20Extensions/Profile%20Builder"
+repository = "https://github.com/davidsmavrov-debug/BlackFox-CAD/tree/4aa4d4fb40febe78fb012477fe16a162edbf1da1/IngeTrazo%20Extensions/Profile%20Builder"
 download = "https://github.com/davidsmavrov-debug/BlackFox-CAD/releases/download/profile-builder-v1.0.0/BlackFox_Profile_Builder_1.0.0-complete-catalog.zip"
-sha256 = "82f2081a51a7c52d79e7bd5a4f580710cbcd7ca45295dd7f70400fb6cf5c7085"
+sha256 = "ed038fac23d05c44254780b8bb010cc67f7deffe0f7d6202c4cb67081cc34ce0"
 ingetrazo = "0.6.6"
 tags = ["architecture", "structures", "productivity"]
 screenshot = "blackfox_profile_builder.webp"
@@ -22,12 +22,13 @@ pt = "Crie perfis e conjuntos ao longo de trajetos, gerencie bibliotecas IGZ e e
 
 [description]
 en = """
-Model and edit members, sweep profiles along selected or drawn paths, and build assemblies with repeating IGZ components. The catalog includes 7,281 profiles including 5,419 documented international steel, aluminium and timber sections and accepts local folders of native IGZ profiles. Export quantity and cost reports to CSV or HTML. The extension includes a Help tab and runs with IngeTrazo's bundled dependencies.
+Model and edit members, sweep profiles along selected or drawn paths, and build assemblies with repeating IGZ components. The catalog includes 12393 profiles including 10531 documented international steel, aluminium and timber sections and accepts local folders of native IGZ profiles. Export quantity and cost reports to CSV or HTML. The extension includes a Help tab and runs with IngeTrazo's bundled dependencies.
 """
 es = """
-Modela y edita perfiles a lo largo de recorridos dibujados o seleccionados y crea conjuntos con componentes IGZ repetidos. El catálogo incluye 7281 perfiles, entre ellos 5419 secciones internacionales documentadas de acero, aluminio y madera y admite carpetas locales con perfiles IGZ. Exporta mediciones y costes a CSV o HTML. Incluye una pestaña de ayuda y utiliza las dependencias de IngeTrazo.
+Modela y edita perfiles a lo largo de recorridos dibujados o seleccionados y crea conjuntos con componentes IGZ repetidos. El catálogo incluye 12393 perfiles, entre ellos 10531 secciones internacionales documentadas de acero, aluminio y madera y admite carpetas locales con perfiles IGZ. Exporta mediciones y costes a CSV o HTML. Incluye una pestaña de ayuda y utiliza las dependencias de IngeTrazo.
 """
 pt = """
-Modele e edite perfis ao longo de trajetos desenhados ou selecionados e crie conjuntos com componentes IGZ repetidos. O catálogo inclui 7281 perfis, incluindo 5419 seções internacionais documentadas de aço, alumínio e madeira e aceita pastas locais de perfis IGZ. Exporte quantitativos e custos em CSV ou HTML. A extensão inclui uma aba de ajuda e usa as dependências do IngeTrazo.
+Modele e edite perfis ao longo de trajetos desenhados ou selecionados e crie conjuntos com componentes IGZ repetidos. O catálogo inclui 12393 perfis, incluindo 10531 seções internacionais documentadas de aço, alumínio e madeira e aceita pastas locais de perfis IGZ. Exporte quantitativos e custos em CSV ou HTML. A extensão inclui uma aba de ajuda e usa as dependências do IngeTrazo.
 """
+
 
