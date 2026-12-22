@@ -1,0 +1,25 @@
+id = "axis_hinge"
+version = "0.1.0"
+author = "G. Andreotti"
+author_url = "https://github.com/joejivaros"
+
+license = "GPL-3.0-or-later"
+
+repository = "https://github.com/joejivaros/Plugin"
+
+download = "https://github.com/joejivaros/Plugin/releases/download/axis_hinge-v0.1.0/axis_hinge-v0.1.0.zip"
+sha256 = "54117202d9dd138312796fc49bc4bcbd9231858347eb15e8840daaa9d0fd9ad8"
+
+ingetrazo = "0.6.6"
+
+tags = ["architecture", "productivity"]
+
+[name]
+en = "Hinge on Axes"
+es = "Bisagra sobre los ejes"
+pt = "Dobradiça nos eixos"
+
+[summary]
+en = "Hinge a door, lid or drawer on the object's own red, green or blue axis, placed with Change Axes, so a handle no longer moves the pivot off the door's edge."
+es = "Ponga la bisagra de una puerta, tapa o cajón sobre el eje rojo, verde o azul del propio objeto, colocado con Cambiar ejes, para que el tirador ya no aleje el pivote del canto de la puerta."
+pt = "Coloque a dobradiça de uma porta, tampa ou gaveta no eixo vermelho, verde ou azul do próprio objeto, posicionado com Alterar Eixos, para que a maçaneta já não afaste o pivô da borda da porta."
