@@ -3,9 +3,9 @@ version = "1.0.0"
 author = "David Mavrov"
 author_url = "https://github.com/davidsmavrov-debug"
 license = "GPL-3.0-only"
-repository = "https://github.com/davidsmavrov-debug/BlackFox-CAD/tree/88994aa4b35ee1f8e7eafe4da8be2036af5f7b07/IngeTrazo%20Extensions/Profile%20Builder"
-download = "https://raw.githubusercontent.com/davidsmavrov-debug/BlackFox-CAD/41f54c46b005724c91dda8029f6e8dde0edc9c81/IngeTrazo%20Extensions/Profile%20Builder/BlackFox_Profile_Builder_1.0.0.zip"
-sha256 = "cf73600067b589ea5ca38343b6591a99b7c6ec5791162ccb00a3b6674c83c977"
+repository = "https://github.com/davidsmavrov-debug/BlackFox-CAD/tree/72fe69b6dd81154ceb1c11dce4a2a7b90a5a5ae2/IngeTrazo%20Extensions/Profile%20Builder"
+download = "https://github.com/davidsmavrov-debug/BlackFox-CAD/releases/download/profile-builder-v1.0.0/BlackFox_Profile_Builder_1.0.0-complete-catalog.zip"
+sha256 = "53e669851e9e62067fd8048e58b3c9475f01ecef80dbe29e716769e11b29d8c3"
 ingetrazo = "0.6.6"
 tags = ["architecture", "structures", "productivity"]
 screenshot = "blackfox_profile_builder.webp"
@@ -22,11 +22,11 @@ pt = "Crie perfis e conjuntos ao longo de trajetos, gerencie bibliotecas IGZ e e
 
 [description]
 en = """
-Model and edit members, sweep profiles along selected or drawn paths, and build assemblies with repeating IGZ components. The catalog includes 1,792 European sections and accepts local folders of native IGZ profiles. Export quantity and cost reports to CSV or HTML. The extension includes a Help tab and runs with IngeTrazo's bundled dependencies.
+Model and edit members, sweep profiles along selected or drawn paths, and build assemblies with repeating IGZ components. The catalog includes 7,563 profiles, including 1,792 European sections and accepts local folders of native IGZ profiles. Export quantity and cost reports to CSV or HTML. The extension includes a Help tab and runs with IngeTrazo's bundled dependencies.
 """
 es = """
-Modela y edita perfiles a lo largo de recorridos dibujados o seleccionados y crea conjuntos con componentes IGZ repetidos. El catálogo incluye 1792 perfiles europeos y admite carpetas locales con perfiles IGZ. Exporta mediciones y costes a CSV o HTML. Incluye una pestaña de ayuda y utiliza las dependencias de IngeTrazo.
+Modela y edita perfiles a lo largo de recorridos dibujados o seleccionados y crea conjuntos con componentes IGZ repetidos. El catálogo incluye 7563 perfiles, entre ellos 1792 perfiles europeos y admite carpetas locales con perfiles IGZ. Exporta mediciones y costes a CSV o HTML. Incluye una pestaña de ayuda y utiliza las dependencias de IngeTrazo.
 """
 pt = """
-Modele e edite perfis ao longo de trajetos desenhados ou selecionados e crie conjuntos com componentes IGZ repetidos. O catálogo inclui 1792 perfis europeus e aceita pastas locais de perfis IGZ. Exporte quantitativos e custos em CSV ou HTML. A extensão inclui uma aba de ajuda e usa as dependências do IngeTrazo.
+Modele e edite perfis ao longo de trajetos desenhados ou selecionados e crie conjuntos com componentes IGZ repetidos. O catálogo inclui 7563 perfis, incluindo 1792 perfis europeus e aceita pastas locais de perfis IGZ. Exporte quantitativos e custos em CSV ou HTML. A extensão inclui uma aba de ajuda e usa as dependências do IngeTrazo.
 """
