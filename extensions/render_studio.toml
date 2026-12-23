@@ -1,5 +1,5 @@
 id = "render_studio"
-version = "0.37.0"
+version = "0.38.0"
 author = "moominot"
 author_url = "https://github.com/moominot"
 
@@ -8,8 +8,8 @@ license = "GPL-3.0-or-later"
 repository = "https://github.com/moominot/ingetrazo-render-studio"
 
 # The release asset, under the release's tag.
-download = "https://github.com/moominot/ingetrazo-render-studio/releases/download/v0.37.0/render_studio-0.37.0.zip"
-sha256 = "a238eca2c57a254a2a06eb9bfcb8fb970185c90577a5b187bf303081c21c11ad"
+download = "https://github.com/moominot/ingetrazo-render-studio/releases/download/v0.38.0/render_studio-0.38.0.zip"
+sha256 = "6928e1cc1c4ea8c1c3b960df7fd2d4b6adaf13027673882adfcacef809a7ee92"
 
 ingetrazo = "0.6.2.1"
 
@@ -27,4 +27,4 @@ en = "The power of Blender with the simplicity of IngeTrazo: stunning images in 
 pt = "O poder do Blender com a simplicidade do IngeTrazo: imagens impressionantes em 3 cliques e navegação fotorrealista ao vivo. Ambientes, estilos, cortes e panoramas 360°."
 
 [description]
-en = "The power of Blender with the simplicity of IngeTrazo: make stunning images in 3 clicks, and move around a live photorealistic view. It drives the Blender that IngeTrazo's Render tab already uses, with IngeTrazo's own scene script plus a look on top. A panel of cards (Main, Style, Environment, Section, Output), and an Expert mode with every setting, a search box and an eye to choose what each page shows. Five light buttons (sunny, cloudy, golden hour, night, interior), each with its exposure metered, AgX and white balance, and a gallery of presets with thumbnails. Style: surface (real materials, one colour or material, none, light analysis in lux), outline and finish (sketch, watercolour, a paper or canvas texture), which combine. Environment: sun by place and date, clouds and stars; shadows as rendered, in a colour or hatched; a background that is the sky, a 360° panorama, a fixed picture, a plain colour or transparent; generated ground with any material (grass included), horizon and fog. Lights and materials open in windows of their own: point, spot, area and sun lights, IES profiles, a material editor with types (foliage and grass included) and maps; both have an Expert page and a sample of the material or the light rendered by Blender. Section: the section plane or section box cuts the render, with a cap from the drawing's textures, a flat colour or a hatching, and its outline. Output: flat or 360° panorama, two-point perspective, size, PNG, JPEG, 16-bit PNG or TIFF, OpenEXR, and the ticked scenes in bulk. A toolbar and a live preview window where the mouse moves the camera; Automatic engine (Cycles with a graphics card, else EEVEE). Proxies render as their full models; what is hidden stays out of the render."
+en = "The power of Blender with the simplicity of IngeTrazo: make stunning images in 3 clicks, and move around a live photorealistic view. It drives the Blender that IngeTrazo's Render tab already uses, with IngeTrazo's own scene script plus a look on top. A panel of cards (Main, Style, Environment, Section, Output), and an Expert mode with every setting, a search box and an eye to choose what each page shows. Five light buttons (sunny, cloudy, golden hour, night, interior), each with its exposure metered, AgX and white balance, and a gallery of presets with thumbnails. Style: surface (real materials, one colour or material, none, light analysis in lux), outline and finish (sketch, watercolour, a paper or canvas texture), which combine. Environment: sun by place and date, clouds and stars; shadows as rendered, in a colour or hatched; a background that is the sky, a 360° panorama, a fixed picture, a plain colour or transparent; generated ground with any material (grass included), horizon and fog. Lights and materials open in windows of their own: point, spot, area and sun lights that are objects of the drawing, IES profiles from a file or from a data sheet's figures, a material editor with types (foliage, grass and woven fabric included) and one place for each map; both have an Expert page and a sample of the material or the light rendered by Blender, load from Blender files (.blend) and save to the Render Studio Library. The Library's walking people walk in a video. Section: the section plane or section box cuts the render, with a cap from the drawing's textures, a flat colour or a hatching, and its outline. Output: flat or 360° panorama, two-point perspective, size, PNG, JPEG, 16-bit PNG or TIFF, OpenEXR, and the ticked scenes in bulk. A toolbar and a live preview window where the mouse moves the camera; Automatic engine (Cycles with a graphics card, else EEVEE). Proxies render as their full models; what is hidden stays out of the render."
