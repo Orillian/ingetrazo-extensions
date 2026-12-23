@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated": "2026-12-23T11:58Z",
+ "generated": "2026-12-23T12:58Z",
  "tags": [
   "analysis",
   "architecture",
@@ -452,13 +452,13 @@
   },
   {
    "id": "plugins_toolbar",
-   "version": "3.82",
+   "version": "3.83",
    "author": "Phillip Edwards (Eddy)",
    "author_url": "https://github.com/eddy-99",
    "license": "GPL-3.0-or-later",
    "repository": "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo",
-   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/1c9a2c8cb2a74d430197eaa871833e1da3b35e6d/plugins/3D_Eddys/ed3d_plugins_toolbar.py",
-   "sha256": "1bea2f9b9d460d87fb6bd4352babeb800676979e8cb04cae1edc7b3c07cccbc0",
+   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/17efb027fd5270703ca30dba0892d1258da8b110/plugins/3D_Eddys/ed3d_plugins_toolbar.py",
+   "sha256": "5ae15c36a994d42ccef7f3e3951eefe03f94aa1c5c077e73475e94e7d804052b",
    "ingetrazo": "0.5.11",
    "tags": [
     "productivity"
@@ -476,7 +476,7 @@
    },
    "reviewed": false,
    "added_at": "2026-11-01T14:54Z",
-   "updated_at": "2026-12-20T05:04Z",
+   "updated_at": "2026-12-23T12:58Z",
    "screenshot_sha": "f8ac91d11b01ea0b",
    "thumb": "plugins_toolbar.webp"
   },
@@ -778,13 +778,13 @@
   },
   {
    "id": "ed3d_tunnel_portals",
-   "version": "1.3",
+   "version": "1.4",
    "author": "Phillip Edwards (Eddy)",
    "author_url": "https://github.com/eddy-99",
    "license": "GPL-3.0-or-later",
    "repository": "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo",
-   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/f22598d3fd1e5bb9f4c4b5e53215ee7a4a5cd069/plugins/3D_Eddys/ed3d_tunnel_portals.py",
-   "sha256": "f1bfc0c989b3a911169bbec18c4de18cbc5b9b45ef7f2e8e60ff44ed60f9a72a",
+   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/17efb027fd5270703ca30dba0892d1258da8b110/plugins/3D_Eddys/ed3d_tunnel_portals.py",
+   "sha256": "b07292aa14120c434936ee1e069993cc40c77229c4a3f6b00fff2bd6def80b8e",
    "ingetrazo": "0.5.11",
    "tags": [
     "fabrication"
@@ -802,7 +802,7 @@
    },
    "reviewed": false,
    "added_at": "2026-12-14T17:27Z",
-   "updated_at": "2026-12-14T17:27Z",
+   "updated_at": "2026-12-23T12:58Z",
    "screenshot_sha": "2be8738f5e603999",
    "thumb": "ed3d_tunnel_portals.webp"
   },
@@ -2153,13 +2153,13 @@
   },
   {
    "id": "brick_block_studio",
-   "version": "2.16",
+   "version": "2.17",
    "author": "Phillip Edwards (Eddy)",
    "author_url": "https://github.com/eddy-99",
    "license": "GPL-3.0-or-later",
    "repository": "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo",
-   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/2f216007e7d47fd6cc2c32fb5c1e4d67649ec004/plugins/3D_Eddys/ed3d_brick_block_studio.py",
-   "sha256": "2662d9912b0086cd518fe63def9fb57ab130b94d9b0adc0a4b8237b0e5db8a42",
+   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/17efb027fd5270703ca30dba0892d1258da8b110/plugins/3D_Eddys/ed3d_brick_block_studio.py",
+   "sha256": "33221bf1b73d3af68791abbe4ae8d3230bb4b98389cf4777d1fe4c485782f738",
    "ingetrazo": "0.5.11",
    "tags": [
     "architecture",
@@ -2178,7 +2178,7 @@
    },
    "reviewed": false,
    "added_at": "2026-11-01T14:54Z",
-   "updated_at": "2026-12-21T15:57Z",
+   "updated_at": "2026-12-23T12:58Z",
    "screenshot_sha": "30b72debad88df1d",
    "thumb": "brick_block_studio.webp"
   },
@@ -5050,13 +5050,13 @@
   },
   {
    "id": "roof_tiles",
-   "version": "1.12",
+   "version": "2.8",
    "author": "Phillip Edwards (Eddy)",
    "author_url": "https://github.com/eddy-99",
    "license": "GPL-3.0-or-later",
    "repository": "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo",
-   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/2bb7268c219ed66d640786d141a3c68d13f72427/plugins/3D_Eddys/ed3d_roof_tiles.py",
-   "sha256": "d0adf703dcfac6afd8190c81a026eff09fe01c5f2c80317f78cf76601a749388",
+   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/17efb027fd5270703ca30dba0892d1258da8b110/plugins/3D_Eddys/ed3d_roof_tiles.py",
+   "sha256": "6e88fa46d8dda73ae4ed37b0490e67a0727a3861440571d414d549e0ff799fcf",
    "ingetrazo": "0.5.11",
    "tags": [
     "architecture",
@@ -5075,7 +5075,7 @@
    },
    "reviewed": false,
    "added_at": "2026-11-01T14:54Z",
-   "updated_at": "2026-12-09T23:43Z",
+   "updated_at": "2026-12-23T12:57Z",
    "screenshot_sha": "8660e114b7ec7ed4",
    "thumb": "roof_tiles.webp"
   },
