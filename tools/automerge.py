@@ -14,8 +14,9 @@ Everything else waits for a person: a new extension, someone else's entry,
 
 This script only reads the list of changed files and the entry already on
 ``main``; ``check`` (tools/catalog.py) then reads the new file, and
-``.github/workflows/automerge.yml`` merges only if that check is clean and
-its report has nothing for a reviewer to read.
+``tools/sweep.py`` (every half hour, ``.github/workflows/automerge.yml``)
+merges only if that check is clean and its report has nothing for a
+reviewer to read.
 
 Usage::
 
