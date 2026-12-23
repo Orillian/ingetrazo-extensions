@@ -8,6 +8,7 @@ download = "https://github.com/samgreat1402/draupr-render-ingetrazo/releases/dow
 sha256 = "011ed097a57cde5e0313c5d2c3acc3bda2b2b6b45fb3b36a379b0b6a2fcf8f11"
 ingetrazo = "0.6.6"
 tags = ["rendering", "productivity"]
+screenshot = "draupr_render.webp"
 
 [name]
 en = "Draupr Render"
