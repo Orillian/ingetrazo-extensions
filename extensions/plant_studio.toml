@@ -1,0 +1,27 @@
+id = "plant_studio"
+version = "0.3.1"
+author = "moominot"
+author_url = "https://github.com/moominot"
+
+license = "GPL-3.0-or-later"
+
+repository = "https://github.com/moominot/ingetrazo-plant-studio"
+
+# The release asset, under the release's tag.
+download = "https://github.com/moominot/ingetrazo-plant-studio/releases/download/v0.3.1/plant_studio-0.3.1.zip"
+sha256 = "5f56fda6e48d9279ed05a69243206fecee1a7c2aa84c9f4085cbd72e8221b1ad"
+
+ingetrazo = "0.6.6"
+
+tags = ["architecture", "rendering"]
+screenshot = "plant_studio.webp"
+
+[name]
+es = "Plant Studio"
+en = "Plant Studio"
+pt = "Plant Studio"
+
+[summary]
+es = "Plantas de jardín ligeras y esquemáticas: matas, trepadoras que cubren una pared dibujada, cactus y árboles mediterráneos, con 34 predefinidos y un límite de triángulos. No pretenden ser fieles a la realidad."
+en = "Light, schematic garden plants: shrubs, climbers that cover a drawn wall, cacti and Mediterranean trees, with 34 presets and a triangle limit. They do not aim to be true to life."
+pt = "Plantas de jardim leves e esquemáticas: arbustos, trepadeiras que cobrem uma parede desenhada, cactos e árvores mediterrâneas, com 34 predefinições e um limite de triângulos. Não pretendem ser fiéis à realidade."
