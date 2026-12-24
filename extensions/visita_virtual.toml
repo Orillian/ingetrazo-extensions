@@ -1,5 +1,5 @@
 id = "visita_virtual"
-version = "0.5.2"
+version = "0.6.0"
 author = "moominot"
 author_url = "https://github.com/moominot"
 
@@ -8,10 +8,12 @@ license = "GPL-3.0-or-later"
 repository = "https://github.com/moominot/ingetrazo-render-studio-tour"
 
 # The release asset, under the release's tag.
-download = "https://github.com/moominot/ingetrazo-render-studio-tour/releases/download/v0.5.2/render_studio_360_tour-0.5.2.zip"
-sha256 = "943c4471be9c8df477596125d8d916a85f95e7dd0011e75df5b9680cd84f8115"
+download = "https://github.com/moominot/ingetrazo-render-studio-tour/releases/download/v0.6.0/render_studio_360_tour-0.6.0.zip"
+sha256 = "26307b8e8e4c6bfa75f28e0e8d6c26473cfe8025c19b8446c908d3b34a13f387"
 
 ingetrazo = "0.6.2.1"
+
+screenshot = "visita_virtual.webp"
 
 tags = ["rendering", "architecture"]
 
@@ -21,6 +23,6 @@ en = "Render Studio 360 Tour"
 pt = "Render Studio 360 Tour"
 
 [summary]
-es = "Marca puntos de vista en el modelo, Render Studio hace panorámicas 360° de cada uno y se exporta una visita virtual en un solo HTML: zonas con plano, enlaces entre puntos y etiquetas con texto, imágenes y vídeos. Requiere Render Studio."
-en = "Mark viewpoints on the model, Render Studio renders a 360° panorama of each, and you export a virtual tour as one HTML file: zones with maps, links between points, and labels with text, pictures and videos. Needs Render Studio."
-pt = "Marque pontos de vista no modelo, o Render Studio gera panoramas 360° de cada um e exporta-se uma visita virtual num único HTML: zonas com planta, ligações entre pontos e etiquetas com texto, imagens e vídeos. Requer o Render Studio."
+es = "Marca puntos de vista: Render Studio hace panorámicas 360° y se exporta una visita virtual en un solo HTML, con planos, enlaces, interruptores (luces, mobiliario, hora) y etiquetas con vídeos. Giroscopio y Cardboard. Requiere Render Studio."
+en = "Mark viewpoints on the model: Render Studio renders 360° panoramas and you export a virtual tour as one HTML file, with maps, links, switches (lights, furniture, hour) and labels with videos. Gyroscope and Cardboard. Needs Render Studio."
+pt = "Marque pontos de vista: o Render Studio gera panoramas 360° e exporta-se uma visita virtual num único HTML, com plantas, ligações, interruptores (luzes, mobiliário, hora) e etiquetas com vídeos. Giroscópio e Cardboard. Requer Render Studio."
