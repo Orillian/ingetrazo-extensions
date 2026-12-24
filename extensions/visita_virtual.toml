@@ -1,5 +1,5 @@
 id = "visita_virtual"
-version = "0.6.0"
+version = "0.6.1"
 author = "moominot"
 author_url = "https://github.com/moominot"
 
@@ -8,8 +8,8 @@ license = "GPL-3.0-or-later"
 repository = "https://github.com/moominot/ingetrazo-render-studio-tour"
 
 # The release asset, under the release's tag.
-download = "https://github.com/moominot/ingetrazo-render-studio-tour/releases/download/v0.6.0/render_studio_360_tour-0.6.0.zip"
-sha256 = "26307b8e8e4c6bfa75f28e0e8d6c26473cfe8025c19b8446c908d3b34a13f387"
+download = "https://github.com/moominot/ingetrazo-render-studio-tour/releases/download/v0.6.1/render_studio_360_tour-0.6.1.zip"
+sha256 = "adefdb2aa4c1e13960155f635b8542339648dae149f49db7e5317bc8eaed7d52"
 
 ingetrazo = "0.6.2.1"
 
