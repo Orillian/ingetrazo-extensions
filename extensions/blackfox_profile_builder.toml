@@ -28,7 +28,7 @@ es = """
 Modela y edita perfiles a lo largo de recorridos dibujados o seleccionados y crea conjuntos con componentes IGZ repetidos. El catálogo incluye 10531 secciones internacionales documentadas de acero, aluminio y madera y admite carpetas locales con perfiles IGZ. Exporta mediciones y costes a CSV o HTML. Incluye una pestaña de ayuda y utiliza las dependencias de IngeTrazo.
 """
 pt = """
-Modele e edite perfis ao longo de trajetos desenhados ou selecionados e crie conjuntos com componentes IGZ repetidos. O catálogo inclui 10531 seções internacionais documentadas de aço, alumínio e madeira e aceita pastas locais de perfis IGZ. Exporte quantitativos e custos em CSV ou HTML. A extensão inclui uma aba de ajuda e usa as dependências do IngeTrazo.
+Modele perfis e conjuntos ao longo de trajetos desenhados ou selecionados. Use o catálogo de perfis documentados ou bibliotecas IGZ próprias. Exporte quantitativos e custos em CSV ou HTML.
 """
 
 
