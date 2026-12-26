@@ -1,0 +1,19 @@
+id = "draupr_render"
+version = "1.1"
+author = "samgreat1402"
+author_url = "https://github.com/samgreat1402"
+license = "MIT"
+repository = "https://github.com/samgreat1402/draupr-render-ingetrazo"
+download = "https://github.com/samgreat1402/draupr-render-ingetrazo/releases/download/v1.1/draupr_render-1.1.zip"
+sha256 = "5e3d33bea5900136e7a6353f8e45bab0e906f658ce1f4e8efbb50ffbf34d49f0"
+ingetrazo = "0.6.6"
+tags = ["rendering", "productivity"]
+screenshot = "draupr_render.webp"
+
+[name]
+en = "Draupr Render"
+es = "Draupr Render"
+
+[summary]
+en = "Material Studio in IngeTrazo: edit finishes, maps and mapping; find Poly Haven and AmbientCG materials; paint them on selected faces; and open Draupr Render."
+es = "Material Studio en IngeTrazo: edita acabados, mapas y mapeado; busca materiales de Poly Haven y AmbientCG; píntalos en caras seleccionadas y abre Draupr Render."
