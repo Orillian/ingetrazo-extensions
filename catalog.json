@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated": "2026-12-24T15:17Z",
+ "generated": "2026-12-26T04:45Z",
  "tags": [
   "analysis",
   "architecture",
@@ -4277,6 +4277,37 @@
    "thumb": "planarq.webp"
   },
   {
+   "id": "plant_studio",
+   "version": "0.3.1",
+   "author": "moominot",
+   "author_url": "https://github.com/moominot",
+   "license": "GPL-3.0-or-later",
+   "repository": "https://github.com/moominot/ingetrazo-plant-studio",
+   "download": "https://github.com/moominot/ingetrazo-plant-studio/releases/download/v0.3.1/plant_studio-0.3.1.zip",
+   "sha256": "5f56fda6e48d9279ed05a69243206fecee1a7c2aa84c9f4085cbd72e8221b1ad",
+   "ingetrazo": "0.6.6",
+   "tags": [
+    "architecture",
+    "rendering"
+   ],
+   "screenshot": "plant_studio.webp",
+   "name": {
+    "es": "Plant Studio",
+    "en": "Plant Studio",
+    "pt": "Plant Studio"
+   },
+   "summary": {
+    "es": "Plantas de jardín ligeras y esquemáticas: matas, trepadoras que cubren una pared dibujada, cactus y árboles mediterráneos, con 34 predefinidos y un límite de triángulos. No pretenden ser fieles a la realidad.",
+    "en": "Light, schematic garden plants: shrubs, climbers that cover a drawn wall, cacti and Mediterranean trees, with 34 presets and a triangle limit. They do not aim to be true to life.",
+    "pt": "Plantas de jardim leves e esquemáticas: arbustos, trepadeiras que cobrem uma parede desenhada, cactos e árvores mediterrâneas, com 34 predefinições e um limite de triângulos. Não pretendem ser fiéis à realidade."
+   },
+   "reviewed": false,
+   "added_at": "2026-12-24T23:21Z",
+   "updated_at": "2026-12-24T23:21Z",
+   "screenshot_sha": "1e906e283b0c4a56",
+   "thumb": "plant_studio.webp"
+  },
+  {
    "id": "floor_plan",
    "version": "1.8",
    "author": "Phillip Edwards (Eddy)",
@@ -4521,14 +4552,15 @@
   },
   {
    "id": "visita_virtual",
-   "version": "0.5.2",
+   "version": "0.6.1",
    "author": "moominot",
    "author_url": "https://github.com/moominot",
    "license": "GPL-3.0-or-later",
    "repository": "https://github.com/moominot/ingetrazo-render-studio-tour",
-   "download": "https://github.com/moominot/ingetrazo-render-studio-tour/releases/download/v0.5.2/render_studio_360_tour-0.5.2.zip",
-   "sha256": "943c4471be9c8df477596125d8d916a85f95e7dd0011e75df5b9680cd84f8115",
+   "download": "https://github.com/moominot/ingetrazo-render-studio-tour/releases/download/v0.6.1/render_studio_360_tour-0.6.1.zip",
+   "sha256": "adefdb2aa4c1e13960155f635b8542339648dae149f49db7e5317bc8eaed7d52",
    "ingetrazo": "0.6.2.1",
+   "screenshot": "visita_virtual.webp",
    "tags": [
     "rendering",
     "architecture"
@@ -4539,13 +4571,15 @@
     "pt": "Render Studio 360 Tour"
    },
    "summary": {
-    "es": "Marca puntos de vista en el modelo, Render Studio hace panorámicas 360° de cada uno y se exporta una visita virtual en un solo HTML: zonas con plano, enlaces entre puntos y etiquetas con texto, imágenes y vídeos. Requiere Render Studio.",
-    "en": "Mark viewpoints on the model, Render Studio renders a 360° panorama of each, and you export a virtual tour as one HTML file: zones with maps, links between points, and labels with text, pictures and videos. Needs Render Studio.",
-    "pt": "Marque pontos de vista no modelo, o Render Studio gera panoramas 360° de cada um e exporta-se uma visita virtual num único HTML: zonas com planta, ligações entre pontos e etiquetas com texto, imagens e vídeos. Requer o Render Studio."
+    "es": "Marca puntos de vista: Render Studio hace panorámicas 360° y se exporta una visita virtual en un solo HTML, con planos, enlaces, interruptores (luces, mobiliario, hora) y etiquetas con vídeos. Giroscopio y Cardboard. Requiere Render Studio.",
+    "en": "Mark viewpoints on the model: Render Studio renders 360° panoramas and you export a virtual tour as one HTML file, with maps, links, switches (lights, furniture, hour) and labels with videos. Gyroscope and Cardboard. Needs Render Studio.",
+    "pt": "Marque pontos de vista: o Render Studio gera panoramas 360° e exporta-se uma visita virtual num único HTML, com plantas, ligações, interruptores (luzes, mobiliário, hora) e etiquetas com vídeos. Giroscópio e Cardboard. Requer Render Studio."
    },
    "reviewed": false,
    "added_at": "2026-12-18T16:35Z",
-   "updated_at": "2026-12-23T22:16Z"
+   "updated_at": "2026-12-24T17:49Z",
+   "screenshot_sha": "8650aa9cb4d5aed2",
+   "thumb": "visita_virtual.webp"
   },
   {
    "id": "asset_manager",
