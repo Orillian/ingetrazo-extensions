@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated": "2026-12-26T04:48Z",
+ "generated": "2026-12-26T05:06Z",
  "tags": [
   "analysis",
   "architecture",
@@ -708,6 +708,43 @@
    "updated_at": "2026-11-01T15:28Z",
    "screenshot_sha": "d6c883f2e3c19567",
    "thumb": "blackfox_catenary.webp"
+  },
+  {
+   "id": "blackfox_profile_builder",
+   "version": "1.0.0",
+   "author": "David Mavrov",
+   "author_url": "https://github.com/davidsmavrov-debug",
+   "license": "GPL-3.0-only",
+   "repository": "https://github.com/davidsmavrov-debug/BlackFox-CAD/tree/e1ab3927cd91cf58cfc7662de0443647032f510a/IngeTrazo%20Extensions/Profile%20Builder",
+   "download": "https://github.com/davidsmavrov-debug/BlackFox-CAD/releases/download/profile-builder-v1.0.0-review2/BlackFox_Profile_Builder_1.0.0-review2.zip",
+   "sha256": "ceee247e594538664d8141ec62f9bd25e6be5bf6709fff419d7630bac47780e7",
+   "ingetrazo": "0.6.6",
+   "tags": [
+    "architecture",
+    "structures",
+    "productivity"
+   ],
+   "screenshot": "blackfox_profile_builder.webp",
+   "name": {
+    "en": "BlackFox Profile Builder",
+    "es": "BlackFox Profile Builder",
+    "pt": "BlackFox Profile Builder"
+   },
+   "summary": {
+    "en": "Build profile members and assemblies along paths, manage native IGZ profile libraries, and export quantities.",
+    "es": "Construye perfiles y conjuntos a lo largo de recorridos, gestiona bibliotecas IGZ y exporta mediciones.",
+    "pt": "Crie perfis e conjuntos ao longo de trajetos, gerencie bibliotecas IGZ e exporte quantitativos."
+   },
+   "description": {
+    "en": "Model and edit members, sweep profiles along selected or drawn paths, and build assemblies with repeating IGZ components. The catalog includes 10531 documented international steel, aluminium and timber sections and accepts local folders of native IGZ profiles. Export quantity and cost reports to CSV or HTML. The extension includes a Help tab and runs with IngeTrazo's bundled dependencies.\n",
+    "es": "Modela y edita perfiles a lo largo de recorridos dibujados o seleccionados y crea conjuntos con componentes IGZ repetidos. El catálogo incluye 10531 secciones internacionales documentadas de acero, aluminio y madera y admite carpetas locales con perfiles IGZ. Exporta mediciones y costes a CSV o HTML. Incluye una pestaña de ayuda y utiliza las dependencias de IngeTrazo.\n",
+    "pt": "Modele perfis e conjuntos ao longo de trajetos desenhados ou selecionados. Use o catálogo de perfis documentados ou bibliotecas IGZ próprias. Exporte quantitativos e custos em CSV ou HTML.\n"
+   },
+   "reviewed": false,
+   "added_at": "2026-12-22T01:26Z",
+   "updated_at": "2026-12-22T01:26Z",
+   "screenshot_sha": "e2dd74d7d6588f07",
+   "thumb": "blackfox_profile_builder.webp"
   },
   {
    "id": "blackfox_skp_exporter",
