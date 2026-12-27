@@ -1,15 +1,15 @@
 id = "igz_navcube"
-version = "1.1.0"
+version = "1.1.1"
 author = "Ezequiel M. Rezende"
 author_url = "https://github.com/em-rezende"
 
 license = "GPL-3.0-or-later"
 repository = "https://github.com/em-rezende/Ingetrazo-igz-navcube"
 
-download = "https://github.com/em-rezende/Ingetrazo-igz-navcube/releases/download/v1.1.0/igz_navcube-v1.1.0.zip"
-sha256 = "8c0430c3745dd9676700b23b229f2249bcfe42c14f6549e319b4c0d86be7e6d3"
+download = "https://github.com/em-rezende/Ingetrazo-igz-navcube/releases/download/v1.1.1/igz_navcube-v1.1.1.zip"
+sha256 = "0806565a7b92070782e5f41983126910f7979708525854de9293ed032b0a5fd2"
 
-ingetrazo = "0.6.2"
+ingetrazo = "0.6.6"
 tags = ["drawing", "productivity"]
 screenshot = "igz_navcube.png"
 
