@@ -14,16 +14,16 @@
 # publique o ZIP numa Release e atualize version, download e sha256 aqui.
 
 id = "igz_dynamic_sky"
-version = "1.0.0"
+version = "1.0.1"
 author = "Ezequiel M. Rezende"
 author_url = "https://github.com/em-rezende"
 
 license = "GPL-3.0-or-later"
 repository = "https://github.com/em-rezende/Ingetrazo-igz-dynamic_sky"
-download = "https://github.com/em-rezende/Ingetrazo-igz-dynamic_sky/releases/download/v1.0.0/igz_dynamic_sky-1.0.0.zip"
-sha256 = "1f40a16c253d46150f368f3e97b65d7b19b7010072aeaf267bab715ad92064ea"
+download = "https://github.com/em-rezende/Ingetrazo-igz-dynamic_sky/releases/download/v1.0.1/igz_dynamic_sky-1.0.1.zip"
+sha256 = "9713d47e9e85d108f37735b528943e3bd37e8953911021007e71ca74c4eb92b4"
 
-ingetrazo = "0.6.3.2"
+ingetrazo = "0.6.6"
 screenshot = "igz_dynamic_sky.png"
 tags = ["rendering", "architecture"]
 
