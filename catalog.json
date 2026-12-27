@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated": "2026-12-27T00:35Z",
+ "generated": "2026-12-27T06:28Z",
  "tags": [
   "analysis",
   "architecture",
@@ -1293,14 +1293,14 @@
   },
   {
    "id": "igz_dynamic_sky",
-   "version": "1.0.0",
+   "version": "1.0.1",
    "author": "Ezequiel M. Rezende",
    "author_url": "https://github.com/em-rezende",
    "license": "GPL-3.0-or-later",
    "repository": "https://github.com/em-rezende/Ingetrazo-igz-dynamic_sky",
-   "download": "https://github.com/em-rezende/Ingetrazo-igz-dynamic_sky/releases/download/v1.0.0/igz_dynamic_sky-1.0.0.zip",
-   "sha256": "1f40a16c253d46150f368f3e97b65d7b19b7010072aeaf267bab715ad92064ea",
-   "ingetrazo": "0.6.3.2",
+   "download": "https://github.com/em-rezende/Ingetrazo-igz-dynamic_sky/releases/download/v1.0.1/igz_dynamic_sky-1.0.1.zip",
+   "sha256": "9713d47e9e85d108f37735b528943e3bd37e8953911021007e71ca74c4eb92b4",
+   "ingetrazo": "0.6.6",
    "screenshot": "igz_dynamic_sky.png",
    "tags": [
     "rendering",
@@ -1323,8 +1323,8 @@
    },
    "reviewed": false,
    "added_at": "2026-12-06T20:32Z",
-   "updated_at": "2026-12-06T20:32Z",
-   "screenshot_sha": "419f1078018d49ef",
+   "updated_at": "2026-12-27T06:28Z",
+   "screenshot_sha": "5d8ebfa7ba5dff59",
    "thumb": "igz_dynamic_sky.webp"
   },
   {
@@ -3954,14 +3954,14 @@
   },
   {
    "id": "igz_navcube",
-   "version": "1.1.0",
+   "version": "1.1.1",
    "author": "Ezequiel M. Rezende",
    "author_url": "https://github.com/em-rezende",
    "license": "GPL-3.0-or-later",
    "repository": "https://github.com/em-rezende/Ingetrazo-igz-navcube",
-   "download": "https://github.com/em-rezende/Ingetrazo-igz-navcube/releases/download/v1.1.0/igz_navcube-v1.1.0.zip",
-   "sha256": "8c0430c3745dd9676700b23b229f2249bcfe42c14f6549e319b4c0d86be7e6d3",
-   "ingetrazo": "0.6.2",
+   "download": "https://github.com/em-rezende/Ingetrazo-igz-navcube/releases/download/v1.1.1/igz_navcube-v1.1.1.zip",
+   "sha256": "0806565a7b92070782e5f41983126910f7979708525854de9293ed032b0a5fd2",
+   "ingetrazo": "0.6.6",
    "tags": [
     "drawing",
     "productivity"
@@ -3979,7 +3979,7 @@
    },
    "reviewed": false,
    "added_at": "2026-11-27T17:33Z",
-   "updated_at": "2026-12-06T20:32Z",
+   "updated_at": "2026-12-27T06:27Z",
    "screenshot_sha": "f885f0ae7063a98c",
    "thumb": "igz_navcube.webp"
   },
