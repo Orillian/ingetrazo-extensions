@@ -1,0 +1,21 @@
+id = "ed3d_laser_cut"
+version = "4.20"
+author = "Phillip Edwards (Eddy)"
+author_url = "https://github.com/eddy-99"
+license = "GPL-3.0-or-later"
+repository = "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo"
+download = "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/9cb9b1e1ed3d6a1bdd30ea3653908f892dd8e402/plugins/3D_Eddys/ed3d_laser_cut.py"
+sha256 = "ba7baa60602067ed51d2621294ac1e6c4877a361292e4994bb29e18f67401667"
+ingetrazo = "0.5.11"
+tags = ["fabrication"]
+screenshot = "ed3d_laser_cut.webp"
+
+[name]
+es = "Corte láser 3D"
+en = "3D Laser Cut"
+pt = "Corte a laser 3D"
+
+[summary]
+es = "Convierte un edificio en piezas planas para tu cortadora láser, a cualquier escala: ladrillos y tejas marcados, juntas dentadas o a inglete, base con ranuras, SVG, DXF y guía de montaje. Fresadora CNC: experimental."
+en = "Turns a building into flat pieces for your laser cutter, at any scale: bricks and tiles scored on, finger joints or mitred corners, a slotted base, SVG and DXF sheets and a building guide. CNC router: experimental."
+pt = "Transforma um edifício em peças planas para a sua cortadora a laser, em qualquer escala: tijolos e telhas marcados, juntas dentadas ou em meia-esquadria, base com ranhuras, SVG, DXF e guia de montagem. CNC: experimental."
