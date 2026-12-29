@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated": "2026-12-29T12:59Z",
+ "generated": "2026-12-29T21:00Z",
  "tags": [
   "analysis",
   "architecture",
@@ -5063,13 +5063,13 @@
   },
   {
    "id": "stepexport",
-   "version": "0.6.0",
+   "version": "0.6.3",
    "author": "Nicolas Marc",
    "author_url": "https://github.com/nicolasmarc",
    "license": "GPL-3.0-or-later",
    "repository": "https://github.com/nicolasmarc/ingetrazo-step",
-   "download": "https://raw.githubusercontent.com/nicolasmarc/ingetrazo-step/ada0cb4929336c526455bd06d5d42748a533fcc0/dist/stepexport-0.6.0.zip",
-   "sha256": "ac6c26cea80ffdfd5bae7d1e6e2f7dc3a89ddfa3561d44dee46c08a6b5710c43",
+   "download": "https://raw.githubusercontent.com/nicolasmarc/ingetrazo-step/da9b20c28d21aa0a6d78130b19899ad01ccb6fbc/dist/stepexport-0.6.3.zip",
+   "sha256": "aedf5552f101442b1c92de4c786eeb641b3f7f03970ff299ef53fdd116105ddd",
    "ingetrazo": "0.5.8",
    "tags": [
     "import-export",
@@ -5088,20 +5088,20 @@
    },
    "reviewed": false,
    "added_at": "2026-10-17T20:47Z",
-   "updated_at": "2026-11-22T00:03Z",
+   "updated_at": "2026-12-29T21:00Z",
    "screenshot_sha": "cf43810435ca09fa",
    "thumb": "stepexport-subd.webp"
   },
   {
    "id": "subdiv",
-   "version": "1.4",
+   "version": "1.5",
    "author": "Nicolas Marc",
    "author_url": "https://github.com/nicolasmarc",
    "license": "GPL-3.0-or-later",
    "repository": "https://github.com/nicolasmarc/ingetrazo-subdiv",
-   "download": "https://raw.githubusercontent.com/nicolasmarc/ingetrazo-subdiv/v1.4/dist/subdiv-1.4.zip",
-   "sha256": "b18faccd1d6f5a4cb8f9a8cc89a483e361b506b479809595fece01d1d93cb8a2",
-   "ingetrazo": "0.5.7",
+   "download": "https://raw.githubusercontent.com/nicolasmarc/ingetrazo-subdiv/v1.5/dist/subdiv-1.5.zip",
+   "sha256": "3821738581305158e7c9ca725178b352e24ff0fdf76ff641a637b513e4d5969d",
+   "ingetrazo": "0.6.3",
    "tags": [
     "architecture",
     "drawing"
@@ -5113,13 +5113,13 @@
     "pt": "SubD (modelagem por subdivisão)"
    },
    "summary": {
-    "es": "Modela superficies lisas Catmull-Clark desde una jaula de control: crear, pliegues, dividir, puentear, loft, barrido y revolución con vista previa, simetría y conversión de grupos. Edición rápida.",
-    "en": "Model smooth Catmull-Clark surfaces from a control cage: create, creases, divide, bridge, loft, sweep and revolve with preview, symmetry and group conversion. Fast editing.",
-    "pt": "Modele superfícies lisas Catmull-Clark a partir de uma gaiola de controle: criar, vincos, dividir, ponte, loft, varredura e revolução com pré-visualização, simetria e conversão. Edição rápida."
+    "es": "Modela superficies lisas Catmull-Clark desde una jaula: bocetos que crean y guían piezas (extrusión, loft, barrido, revolución), cortes y booleanas, imágenes de referencia, importación OBJ/PLY/OFF, cebra. Fluido en modelos grandes.",
+    "en": "Model smooth Catmull-Clark surfaces from a cage: sketch curves that make and drive pieces (extrude, loft, sweep, revolve), cuts and booleans, reference images, OBJ/PLY/OFF import, zebra stripes. Fluid on large models.",
+    "pt": "Modele superfícies lisas Catmull-Clark a partir de uma gaiola: esboços que criam e guiam peças (extrusão, loft, varredura, revolução), cortes e booleanas, imagens de referência, importação OBJ/PLY/OFF, zebra. Fluido em modelos grandes."
    },
    "reviewed": false,
    "added_at": "2026-10-11T14:25Z",
-   "updated_at": "2026-11-22T00:03Z",
+   "updated_at": "2026-12-29T21:00Z",
    "screenshot_sha": "0cd263d0bf46dbe9",
    "thumb": "subdiv.webp"
   },
