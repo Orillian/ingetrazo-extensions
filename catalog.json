@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated": "2026-12-29T11:26Z",
+ "generated": "2026-12-29T11:27Z",
  "tags": [
   "analysis",
   "architecture",
@@ -1883,13 +1883,13 @@
   },
   {
    "id": "draupr_render",
-   "version": "1.1",
-   "author": "samgreat1402",
+   "version": "1.3",
+   "author": "Sam Moradi",
    "author_url": "https://github.com/samgreat1402",
    "license": "MIT",
    "repository": "https://github.com/samgreat1402/draupr-render-ingetrazo",
-   "download": "https://github.com/samgreat1402/draupr-render-ingetrazo/releases/download/v1.1/draupr_render-1.1.zip",
-   "sha256": "5e3d33bea5900136e7a6353f8e45bab0e906f658ce1f4e8efbb50ffbf34d49f0",
+   "download": "https://github.com/samgreat1402/draupr-render-ingetrazo/releases/download/v1.3/draupr_render-1.3.zip",
+   "sha256": "a35b58cd03f93202db2cb8822f09971c6b79c7e089157996575283e98224c4a9",
    "ingetrazo": "0.6.6",
    "tags": [
     "rendering",
@@ -1898,15 +1898,22 @@
    "screenshot": "draupr_render.webp",
    "name": {
     "en": "Draupr Render",
-    "es": "Draupr Render"
+    "es": "Draupr Render",
+    "pt": "Draupr Render"
    },
    "summary": {
-    "en": "Material Studio in IngeTrazo: edit finishes, maps and mapping; find Poly Haven and AmbientCG materials; paint them on selected faces; and open Draupr Render.",
-    "es": "Material Studio en IngeTrazo: edita acabados, mapas y mapeado; busca materiales de Poly Haven y AmbientCG; píntalos en caras seleccionadas y abre Draupr Render."
+    "en": "Material Studio in IngeTrazo: edit finishes, maps and mapping; find Poly Haven and AmbientCG materials; paint faces. The Draupr Render viewer (draupr_shell_app.exe) is Windows only; download it from the release page.",
+    "es": "Material Studio en IngeTrazo: edita acabados, mapas y mapeado; busca materiales Poly Haven y AmbientCG; píntalos en caras seleccionadas. El visor Draupr Render (draupr_shell_app.exe) es solo para Windows; descárgalo en las versiones.",
+    "pt": "Material Studio no IngeTrazo: edita acabamentos, mapas e mapeamento; procura materiais Poly Haven e AmbientCG; pinta faces. O visualizador Draupr Render (draupr_shell_app.exe) é só para Windows; descarrega-o na página de versões."
+   },
+   "description": {
+    "en": "Draupr Render adds the Material Studio panel to IngeTrazo and the standalone Draupr Render viewer.\n\n- Material Studio (inside IngeTrazo): edit finishes, maps and mapping; search Poly Haven and AmbientCG materials; paint them on selected faces; save your own presets.\n- Viewer: draupr_shell_app.exe shows the same scene, camera, lights and materials, and follows the Material Studio session.\n\nPlatform: the viewer (draupr_shell_app.exe) is Windows 64-bit only.\nDownload the viewer: https://github.com/samgreat1402/draupr-render-ingetrazo/releases/tag/v1.3 (file Draupr_Render-1.3-win64.zip).\nAuthor: Sam Moradi (https://github.com/samgreat1402). Licence: MIT.\nInstall the panel: Extensions > Manage extensions... > Draupr Render > Install. For the viewer, download the ZIP, extract it and run Install Draupr Render.bat.",
+    "es": "Draupr Render añade el panel Material Studio a IngeTrazo y el visor autónomo Draupr Render.\n\n- Material Studio (dentro de IngeTrazo): edita acabados, mapas y mapeado; busca materiales Poly Haven y AmbientCG; píntalos en caras seleccionadas; guarda tus propios ajustes.\n- Visor: draupr_shell_app.exe muestra la misma escena, cámara, luces y materiales, y sigue la sesión de Material Studio.\n\nPlataforma: el visor (draupr_shell_app.exe) es solo para Windows de 64 bits.\nDescarga del visor: https://github.com/samgreat1402/draupr-render-ingetrazo/releases/tag/v1.2 (archivo Draupr_Render-1.2-win64.zip).\nAutor: samgreat1402 (https://github.com/samgreat1402). Licencia: MIT.\nInstalar el panel: Extensiones > Gestionar extensiones... > Draupr Render > Instalar. Para el visor, descarga el ZIP, extráelo y ejecuta Install Draupr Render.bat.",
+    "pt": "O Draupr Render adiciona o painel Material Studio ao IngeTrazo e o visualizador autónomo Draupr Render.\n\n- Material Studio (dentro do IngeTrazo): edita acabamentos, mapas e mapeamento; procura materiais Poly Haven e AmbientCG; pinta-os nas faces selecionadas; guarda os teus próprios ajustes.\n- Visualizador: draupr_shell_app.exe mostra a mesma cena, câmara, luzes e materiais, e segue a sessão do Material Studio.\n\nPlataforma: o visualizador (draupr_shell_app.exe) é só para Windows de 64 bits.\nDownload do visualizador: https://github.com/samgreat1402/draupr-render-ingetrazo/releases/tag/v1.2 (ficheiro Draupr_Render-1.2-win64.zip).\nAutor: samgreat1402 (https://github.com/samgreat1402). Licença: MIT.\nInstalar o painel: Extensões > Gerir extensões... > Draupr Render > Instalar. Para o visualizador, descarrega o ZIP, extrai-o e executa Install Draupr Render.bat."
    },
    "reviewed": false,
    "added_at": "2026-12-23T20:58Z",
-   "updated_at": "2026-12-23T22:11Z",
+   "updated_at": "2026-12-29T11:26Z",
    "screenshot_sha": "4b51d178769162c8",
    "thumb": "draupr_render.webp"
   },
