@@ -1,0 +1,20 @@
+id = "gradient_paint"
+version = "1.2"
+author = "Arthur de Nobrega"
+author_url = "https://github.com/arthurarquitetoamb"
+license = "GPL-3.0-or-later"
+repository = "https://github.com/arthurarquitetoamb/extension-ingetrazo-gradient-paint"
+download = "https://raw.githubusercontent.com/arthurarquitetoamb/extension-ingetrazo-gradient-paint/1.2/gradient_paint.py"
+sha256 = "56238e7a39489fedabf45dd02553412c99b7ed3695338431b723f508b0e7129d"
+ingetrazo = "0.6.6"
+tags = ["rendering"]
+
+[name]
+es = "Pintura degradada"
+en = "Gradient paint"
+pt = "Pintura com gradiente"
+
+[summary]
+es = "Pintura de superficies con degradado."
+en = "Gradient surface paint."
+pt = "Pintura de superficies com gradiente."
