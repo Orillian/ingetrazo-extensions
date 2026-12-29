@@ -1,0 +1,21 @@
+id = "ed3d_ladders_stairs"
+version = "1.4"
+author = "Phillip Edwards (Eddy)"
+author_url = "https://github.com/eddy-99"
+license = "GPL-3.0-or-later"
+repository = "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo"
+download = "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/9cb9b1e1ed3d6a1bdd30ea3653908f892dd8e402/plugins/3D_Eddys/ed3d_ladders_stairs.py"
+sha256 = "74ab2e2e4f1f0dbec80b85a3946ff7ea225b313cb1a0abdd353fcdfb9bf0668e"
+ingetrazo = "0.5.11"
+tags = ["architecture", "fabrication"]
+screenshot = "ed3d_ladders_stairs.webp"
+
+[name]
+es = "Escaleras y andamios 3D"
+en = "3D Ladders & Stairs"
+pt = "Escadas e andaimes 3D"
+
+[summary]
+es = "Escaleras de mano, escaleras, pasarelas sobre las vías, escaleras de incendios, barandillas y andamios, a cualquier escala. Ajusta el andamio alrededor de su edificio. Muchos salen en piezas planas para imprimir y pegar."
+en = "Ladders, stairs, footbridges over the tracks, fire escapes, handrails and scaffolding, at any scale. Fits scaffolding round your own building. Many come out as flat pieces to print and glue."
+pt = "Escadas de mão, escadas, passagens sobre a linha, escadas de incêndio, corrimões e andaimes, em qualquer escala. Ajusta o andaime à volta do seu edifício. Muitos saem em peças planas para imprimir e colar."
