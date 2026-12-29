@@ -1,0 +1,43 @@
+# Ficha para o catálogo de extensões do IngeTrazo.
+# Destino no pull request: extensions/igz_parking.toml
+# Repositório do catálogo: https://github.com/ingelibre/ingetrazo-extensions
+#
+# Campos conferidos pelo robô do catálogo (tools/catalog.py):
+#   id         → ^[a-z][a-z0-9_]{1,47}$ (igual ao nome da pasta do plugin)
+#   version    → ^\d+(\.\d+){0,3}([.-]?[a-z0-9]+)?$
+#   license    → SPDX de licença livre que conviva com GPL-3.0
+#   download   → URL do .zip (com TAG, nunca «main») e sha256 dele
+#   ingetrazo  → versão do IngeTrazo com que o plugin foi testado
+#   tags       → 1 a 4 da lista fixa do catálogo
+#
+# Depois de qualquer alteração no código: rode `python tools/build_dist.py`,
+# publique o ZIP numa Release e atualize version, download e sha256 aqui.
+
+id = "igz_parking"
+version = "1.0.0"
+author = "Ezequiel M. Rezende"
+author_url = "https://github.com/em-rezende"
+
+license = "GPL-3.0-or-later"
+repository = "https://github.com/em-rezende/Ingetrazo-igz-parking"
+download = "https://github.com/em-rezende/Ingetrazo-igz-parking/releases/download/v1.0.0/igz_parking-1.0.0.zip"
+sha256 = "810469858fd0845e4794c79429cca86550f25c8e4acbefc88ed7acfcebb29ce8"
+
+ingetrazo = "0.6.6"
+screenshot = "igz_parking.png"
+tags = ["architecture", "drawing"]
+
+[name]
+es = "Estacionamiento"
+en = "Parking Layout"
+pt = "Estacionamento"
+
+[summary]
+es = "Dibuja plazas de estacionamiento a lo largo de una línea base marcada con dos clics: ortogonales, inclinadas o paralelas, como líneas o franjas cerradas, en un solo paso de deshacer."
+en = "Draws parking stalls along a baseline you click twice: orthogonal, angled or parallel bays, as line segments or closed marking stripes, in one undo step."
+pt = "Desenha vagas de estacionamento ao longo de uma linha base marcada com dois cliques: ortogonais, inclinadas ou paralelas, em linhas ou faixas fechadas, em um só passo de desfazer."
+
+[description]
+es = "Genera plazas de estacionamiento en la vista de IngeTrazo a partir de una línea base que se marca con dos clics, con vista previa en vivo mientras se mueve el cursor. Acepta plazas ortogonales (90°), inclinadas (30°, 45°, 60°) y paralelas (0° y 180°), y cada plaza se construye siempre como un rectángulo de cuatro ángulos rectos. El espaciado puede ser absoluto (paso exacto, con la sobra al final) o mínimo (reparte la línea base entre las plazas que caben). El dibujo puede ser de líneas o de franjas de marcado cerradas, recuadradas hacia dentro por el espesor configurado. Durante la colocación, Tab invierte el sentido de las plazas, las flechas izquierda y derecha bloquean el eje X o el Y, y Esc cancela. El resultado es un grupo con nombre según sus medidas (por ejemplo, «Plaza 2.5mx5m»), con la numeración de plazas y el total opcionales, y todo entra en el historial en un único paso de deshacer. La barra de herramientas del plugin y el submenú de Extensiones dan acceso al dibujo y a la configuración; los ajustes se guardan en la sesión del usuario."
+en = "Generates parking stalls in the IngeTrazo viewport from a baseline you mark with two clicks, with a live preview while the pointer moves. It supports orthogonal bays (90°), angled bays (30°, 45°, 60°) and parallel bays (0° and 180°), and every stall is built as a rectangle with four square corners. Spacing can be absolute (the exact pitch, any remainder left at the end) or minimum (the baseline is shared out between the stalls that fit). Drawing can be lines or closed marking-stripe faces, inset inwards by the configured thickness. While placing, Tab flips the stall direction, the left and right arrows lock the X or the Y axis, and Esc cancels. The result is a group named after its dimensions (for example, «Stall 2.5mx5m»), with optional stall numbering and a total label, and it all lands in the history as a single undo step. The plugin's toolbar and the Extensions submenu give access to the drawing and to the settings; the configuration is kept in the user's session."
+pt = "Gera vagas de estacionamento na viewport do IngeTrazo a partir de uma linha base marcada com dois cliques, com pré-visualização ao vivo enquanto o cursor se move. Aceita vagas ortogonais (90°), inclinadas (30°, 45°, 60°) e paralelas (0° e 180°), e cada vaga é construída sempre como um retângulo de quatro ângulos retos. O espaçamento pode ser absoluto (passo exato, com a sobra no final) ou mínimo (reparte a linha base entre as vagas que couberem). O desenho pode ser de linhas ou de faixas demarcadoras fechadas, recuadas para dentro pela espessura configurada. Durante o posicionamento, Tab inverte o sentido das vagas, as setas esquerda e direita travam o eixo X ou o Y, e Esc cancela. O resultado é um grupo nomeado pelas dimensões (por exemplo, «Vaga 2.5mx5m»), com numeração das vagas e rótulo de total opcionais, e tudo entra no histórico em um único passo de desfazer. A barra de ferramentas do plugin e o submenu de Extensões dão acesso ao desenho e às configurações; os ajustes ficam guardados na sessão do usuário."
