@@ -1,0 +1,21 @@
+id = "sheetmetal"
+version = "0.3.27"
+author = "Nicolas Marc"
+author_url = "https://github.com/nicolasmarc"
+license = "GPL-3.0-or-later"
+repository = "https://github.com/nicolasmarc/ingetrazo-sheetmetal"
+download = "https://github.com/nicolasmarc/ingetrazo-sheetmetal/releases/download/v0.3.27/sheetmetal-0.3.27.zip"
+sha256 = "1e59140cde4b1b4053a72a605998c4fb5f7c11ede2de1c36c6757ba8a4598a52"
+ingetrazo = "0.6.6"
+tags = ["fabrication", "drawing"]
+screenshot = "sheetmetal.png"
+
+[name]
+es = "Chapa (plegado y transiciones)"
+en = "Sheet Metal (folds and lofts)"
+pt = "Chapa (dobras e transições)"
+
+[summary]
+es = "Chapas plegadas con tiradores: tira de un lado para doblar una pestaña, gira el arco para el ángulo, escribe el valor. Transición de chapa desarrollable (cuadrado a redondo, conos). Desarrollo exacto con factor K y reglas de taller."
+en = "Folded sheet parts by handles: pull an edge to fold a flange, turn the arc for its angle, type the value. Developable sheet lofts (square to round, cones). Exact flat pattern with K-factor, checked against shop rules."
+pt = "Chapas dobradas com alças: puxe um lado para dobrar uma aba, gire o arco para o ângulo, digite o valor. Transição de chapa desenvolvível (quadrado para redondo, cones). Planificação exata com fator K e regras de oficina."
