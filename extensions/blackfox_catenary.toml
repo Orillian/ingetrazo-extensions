@@ -1,15 +1,15 @@
 
 id = "blackfox_catenary"
-version = "1.0.0"
+version = "1.0.1"
 author = "David Mavrov"
 author_url = "https://github.com/davidsmavrov-debug"
 license = "MIT"
 screenshot = "blackfox_catenary.webp"
 repository = "https://github.com/davidsmavrov-debug/BlackFox-CAD"
 
-download = "https://raw.githubusercontent.com/davidsmavrov-debug/BlackFox-CAD/catenary-v1.0.0/IngeTrazo%20Extensions/Catenary/BlackFox_Catenary_v1_0_0.py"
+download = "https://raw.githubusercontent.com/davidsmavrov-debug/BlackFox-CAD/f299a795bba114a7f1e3a4d7084890b27538f532/IngeTrazo%20Extensions/Catenary/BlackFox_Catenary_v1_0_1.py"
 
-sha256 = "ebf18d0d2d4c42c823a7cb0ec55f19295d0ccc8f145914ffac1e85a7af43ef7b"
+sha256 = "1708743e3007927a27a123ec91c5c0811497e4240074206538a0537ce8b4a9de"
 
 ingetrazo = "0.5.11"
 tags = ["structures", "drawing", "education"]
