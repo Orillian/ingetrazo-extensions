@@ -1,12 +1,12 @@
 id = "blackfox_3d_inspector"
-version = "1.2.0"
+version = "1.2.1"
 author = "David Mavrov"
 author_url = "https://github.com/davidsmavrov-debug"
 license = "GPL-3.0-or-later"
 screenshot = "blackfox_3d_inspector.webp"
 repository = "https://github.com/davidsmavrov-debug/BlackFox-CAD/tree/main/IngeTrazo%20Extensions/3D%20Inspector"
-download = "https://raw.githubusercontent.com/davidsmavrov-debug/BlackFox-CAD/3e9544a6f008dad286cb56df261b5a61b2f080b4/IngeTrazo%20Extensions/3D%20Inspector/BlackFox_3D_Inspector_v1_2_0.py"
-sha256 = "ea7cebe34a469e8b2b27554d5078206268d2aeadb63490d77e61b52eea93998b"
+download = "https://raw.githubusercontent.com/davidsmavrov-debug/BlackFox-CAD/f299a795bba114a7f1e3a4d7084890b27538f532/IngeTrazo%20Extensions/3D%20Inspector/BlackFox_3D_Inspector_v1_2_1.py"
+sha256 = "c25b03c5c07647dc7d6515b53460bf5743573f7468715e46c3dc63587e6edb2e"
 ingetrazo = "0.6.2.1"
 tags = ["analysis", "productivity", "education"]
 
