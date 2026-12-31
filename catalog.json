@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated": "2026-12-31T03:37Z",
+ "generated": "2026-12-31T11:32Z",
  "tags": [
   "analysis",
   "architecture",
@@ -452,13 +452,13 @@
   },
   {
    "id": "plugins_toolbar",
-   "version": "3.90",
+   "version": "3.92",
    "author": "Phillip Edwards (Eddy)",
    "author_url": "https://github.com/eddy-99",
    "license": "GPL-3.0-or-later",
    "repository": "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo",
-   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/d89c859cc011e9d4d390220f2956e63a653850e9/plugins/3D_Eddys/ed3d_plugins_toolbar.py",
-   "sha256": "fcc286cf48b870899c71312f20f044f4754cd5e7036b8cf6a77e7c4cd5477521",
+   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/0c09ab7e40d7cc2e6d3706bb86b8c7d402b02443/plugins/3D_Eddys/ed3d_plugins_toolbar.py",
+   "sha256": "dba68e3d8d461cb2c5e1b624106802c3951c6c1312b1e6bf131d4fad7b9bd288",
    "ingetrazo": "0.5.11",
    "tags": [
     "productivity"
@@ -476,7 +476,7 @@
    },
    "reviewed": false,
    "added_at": "2026-11-01T14:54Z",
-   "updated_at": "2026-12-30T22:54Z",
+   "updated_at": "2026-12-31T11:32Z",
    "screenshot_sha": "f8ac91d11b01ea0b",
    "thumb": "plugins_toolbar.webp"
   },
@@ -2165,13 +2165,13 @@
   },
   {
    "id": "ed3d_ladders_stairs",
-   "version": "2.1",
+   "version": "2.4",
    "author": "Phillip Edwards (Eddy)",
    "author_url": "https://github.com/eddy-99",
    "license": "GPL-3.0-or-later",
    "repository": "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo",
-   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/7030291de78874fa4b1fda2c4eb4bc31689f6a0c/plugins/3D_Eddys/ed3d_ladders_stairs.py",
-   "sha256": "6671795bcaf7718fe856678d882f67ca6f5e8123fa9c91e812a4d362bc319187",
+   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/0c09ab7e40d7cc2e6d3706bb86b8c7d402b02443/plugins/3D_Eddys/ed3d_ladders_stairs.py",
+   "sha256": "f96ec4495fc92227412cc4a1403f1f55e74644af915630a55ed7b70a1b557e96",
    "ingetrazo": "0.5.11",
    "tags": [
     "architecture",
@@ -2190,7 +2190,7 @@
    },
    "reviewed": false,
    "added_at": "2026-12-29T11:24Z",
-   "updated_at": "2026-12-30T17:15Z",
+   "updated_at": "2026-12-31T11:32Z",
    "screenshot_sha": "af1b3c2eec6d50f4",
    "thumb": "ed3d_ladders_stairs.webp"
   },
