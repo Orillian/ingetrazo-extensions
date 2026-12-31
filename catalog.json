@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated": "2026-12-30T22:55Z",
+ "generated": "2026-12-31T03:37Z",
  "tags": [
   "analysis",
   "architecture",
@@ -610,14 +610,14 @@
   },
   {
    "id": "blackfox_3d_inspector",
-   "version": "1.2.0",
+   "version": "1.2.1",
    "author": "David Mavrov",
    "author_url": "https://github.com/davidsmavrov-debug",
    "license": "GPL-3.0-or-later",
    "screenshot": "blackfox_3d_inspector.webp",
    "repository": "https://github.com/davidsmavrov-debug/BlackFox-CAD/tree/main/IngeTrazo%20Extensions/3D%20Inspector",
-   "download": "https://raw.githubusercontent.com/davidsmavrov-debug/BlackFox-CAD/3e9544a6f008dad286cb56df261b5a61b2f080b4/IngeTrazo%20Extensions/3D%20Inspector/BlackFox_3D_Inspector_v1_2_0.py",
-   "sha256": "ea7cebe34a469e8b2b27554d5078206268d2aeadb63490d77e61b52eea93998b",
+   "download": "https://raw.githubusercontent.com/davidsmavrov-debug/BlackFox-CAD/f299a795bba114a7f1e3a4d7084890b27538f532/IngeTrazo%20Extensions/3D%20Inspector/BlackFox_3D_Inspector_v1_2_1.py",
+   "sha256": "c25b03c5c07647dc7d6515b53460bf5743573f7468715e46c3dc63587e6edb2e",
    "ingetrazo": "0.6.2.1",
    "tags": [
     "analysis",
@@ -641,7 +641,7 @@
    },
    "reviewed": false,
    "added_at": "2026-11-01T15:28Z",
-   "updated_at": "2026-11-19T22:08Z",
+   "updated_at": "2026-12-31T03:37Z",
    "screenshot_sha": "e821f7a193ce3650",
    "thumb": "blackfox_3d_inspector.webp"
   },
@@ -679,14 +679,14 @@
   },
   {
    "id": "blackfox_catenary",
-   "version": "1.0.0",
+   "version": "1.0.1",
    "author": "David Mavrov",
    "author_url": "https://github.com/davidsmavrov-debug",
    "license": "MIT",
    "screenshot": "blackfox_catenary.webp",
    "repository": "https://github.com/davidsmavrov-debug/BlackFox-CAD",
-   "download": "https://raw.githubusercontent.com/davidsmavrov-debug/BlackFox-CAD/catenary-v1.0.0/IngeTrazo%20Extensions/Catenary/BlackFox_Catenary_v1_0_0.py",
-   "sha256": "ebf18d0d2d4c42c823a7cb0ec55f19295d0ccc8f145914ffac1e85a7af43ef7b",
+   "download": "https://raw.githubusercontent.com/davidsmavrov-debug/BlackFox-CAD/f299a795bba114a7f1e3a4d7084890b27538f532/IngeTrazo%20Extensions/Catenary/BlackFox_Catenary_v1_0_1.py",
+   "sha256": "1708743e3007927a27a123ec91c5c0811497e4240074206538a0537ce8b4a9de",
    "ingetrazo": "0.5.11",
    "tags": [
     "structures",
@@ -705,7 +705,7 @@
    },
    "reviewed": false,
    "added_at": "2026-11-01T15:28Z",
-   "updated_at": "2026-11-01T15:28Z",
+   "updated_at": "2026-12-31T03:36Z",
    "screenshot_sha": "d6c883f2e3c19567",
    "thumb": "blackfox_catenary.webp"
   },
