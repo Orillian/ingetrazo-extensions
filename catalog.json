@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated": "2026-12-31T18:58Z",
+ "generated": "2027-01-01T22:07Z",
  "tags": [
   "analysis",
   "architecture",
@@ -452,13 +452,13 @@
   },
   {
    "id": "plugins_toolbar",
-   "version": "3.92",
+   "version": "3.94",
    "author": "Phillip Edwards (Eddy)",
    "author_url": "https://github.com/eddy-99",
    "license": "GPL-3.0-or-later",
    "repository": "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo",
-   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/0c09ab7e40d7cc2e6d3706bb86b8c7d402b02443/plugins/3D_Eddys/ed3d_plugins_toolbar.py",
-   "sha256": "dba68e3d8d461cb2c5e1b624106802c3951c6c1312b1e6bf131d4fad7b9bd288",
+   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/7ede57db48aff6ad1771d27bfc05c7280a021094/plugins/3D_Eddys/ed3d_plugins_toolbar.py",
+   "sha256": "39342d6563e7bc9e03305fafa19dda8aa0fd06647bc6a6a1f14698dfc5c54e6d",
    "ingetrazo": "0.5.11",
    "tags": [
     "productivity"
@@ -476,7 +476,7 @@
    },
    "reviewed": false,
    "added_at": "2026-11-01T14:54Z",
-   "updated_at": "2026-12-31T11:32Z",
+   "updated_at": "2027-01-01T22:06Z",
    "screenshot_sha": "f8ac91d11b01ea0b",
    "thumb": "plugins_toolbar.webp"
   },
@@ -2354,13 +2354,13 @@
   },
   {
    "id": "brick_block_studio",
-   "version": "2.18",
+   "version": "2.19",
    "author": "Phillip Edwards (Eddy)",
    "author_url": "https://github.com/eddy-99",
    "license": "GPL-3.0-or-later",
    "repository": "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo",
-   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/3183abb31bc08f44b90ea09a19bd679b286e9a7a/plugins/3D_Eddys/ed3d_brick_block_studio.py",
-   "sha256": "d2f60d5163677358e15996b0de6886de42e76971ed99fd3651ecf3d91df5ba1c",
+   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/7ede57db48aff6ad1771d27bfc05c7280a021094/plugins/3D_Eddys/ed3d_brick_block_studio.py",
+   "sha256": "3e5b600dab7bab29744b6944326ee2730c5b1f1618cf174f3c68c0e215540678",
    "ingetrazo": "0.5.11",
    "tags": [
     "architecture",
@@ -2379,7 +2379,7 @@
    },
    "reviewed": false,
    "added_at": "2026-11-01T14:54Z",
-   "updated_at": "2026-12-26T20:46Z",
+   "updated_at": "2027-01-01T22:06Z",
    "screenshot_sha": "30b72debad88df1d",
    "thumb": "brick_block_studio.webp"
   },
